@@ -1,6 +1,6 @@
 {
- "rev": 80,
- "updated": "2026-11-28T09:42:39.000Z",
+ "rev": 81,
+ "updated": "2026-11-30T13:31:28.543Z",
  "events": [
   {
    "id": "ev-2026-10-17-paisagens-onde-fiquei",
@@ -65,26 +65,6 @@
    "place_es": "Complejo Cultural da Levada — Sala Multiusos",
    "venue": "levada-tomar",
    "url": "https://www.cm-tomar.pt/comunicacao/agenda"
-  },
-  {
-   "id": "ev-2026-11-13-festival-zero-folk-songs",
-   "date": "2026-11-13",
-   "time": "21:30",
-   "name": "Festival Zero: Folk Songs & Songs",
-   "name_pt": "Festival Zero | Folk Songs & Songs",
-   "name_es": "Festival Zero: Folk Songs & Songs",
-   "blurb": "Seventeenth-century European song (Dowland, Purcell and others) sung by soprano Eduarda Melo, with Nuno da Rocha on electric guitar as the continuo, staged by Rui Horta. Part of Festival Zero. M/6, 60 min, €5 at the box office (Tue–Sat 15:00–18:00) or bol.pt.",
-   "blurb_pt": "Canção europeia do século XVII (Dowland, Purcell e outros) pela soprano Eduarda Melo, com Nuno da Rocha na guitarra elétrica como baixo contínuo e encenação de Rui Horta. Integrado no Festival Zero. M/6, 60 min, 5 € na bilheteira (terça a sábado, 15h–18h) ou em bol.pt.",
-   "blurb_es": "Canción europea del siglo XVII (Dowland, Purcell y otros) a cargo de la soprano Eduarda Melo, con Nuno da Rocha a la guitarra eléctrica como bajo continuo y puesta en escena de Rui Horta. Dentro del Festival Zero. M/6, 60 min, 5 € en taquilla (martes a sábado, 15:00–18:00) o en bol.pt.",
-   "place": "Cine-Teatro Paraíso",
-   "place_pt": "Cine-Teatro Paraíso",
-   "place_es": "Cine-Teatro Paraíso",
-   "venue": "cineteatro-paraiso",
-   "price": "€5",
-   "price_pt": "5 €",
-   "price_es": "5 €",
-   "url": "https://cineteatro.cm-tomar.pt/festival-zero--folk-songs--songs-",
-   "dateEnd": null
   },
   {
    "id": "ev-2026-11-19-duo-contracello",
@@ -11094,14 +11074,14 @@
    "category": "health",
    "zone": "centro",
    "name": "Ashtanga Yoga classes",
-   "blurb": "Number of classes to choose from in a lovely studio",
+   "blurb": "Step into our purpose built studio, a calm space designed specifically for strength, movement and healing. Guided by Irma a devoted, passionate teacher who tunes into your body's unique needs, you will be supported on a journey toward greater strength, balance, and overall health.\nOur 1 hour and 45 minute sessions blend energizing Ashtanga Vinyasa with gentle somatic movement for both experienced and new members.  Every class also includes dedicated breathwork and deep relaxation to restore your body and mind.\n€9.00 per session",
    "detail": "Wind Valley Yoga",
    "icon": "info",
    "name_pt": "Ashtanga Yoga classes",
-   "blurb_pt": "Number of classes to choose from in a lovely studio",
+   "blurb_pt": "Entre no nosso estúdio especialmente concebido para o efeito, um espaço tranquilo criado especificamente para a força, o movimento e a cura. Orientada por Irma, uma professora dedicada e apaixonada que se sintoniza com as necessidades únicas do seu corpo, terá apoio numa jornada rumo a uma maior força, equilíbrio e saúde geral. As nossas sessões de 1 hora e 45 minutos combinam o Ashtanga Vinyasa energizante com movimentos somáticos suaves, tanto para membros experientes como para novos membros. Cada aula também inclui exercícios de respiração dedicados e relaxamento profundo para restaurar o seu corpo e a sua mente. 9,00 € por sessão",
    "detail_pt": "Wind Valley Yoga",
    "name_es": "Clases de Ashtanga Yoga",
-   "blurb_es": "Número de clases para elegir en un bonito estudio",
+   "blurb_es": "Entra en nuestro estudio especialmente diseñado, un espacio tranquilo concebido específicamente para la fuerza, el movimiento y la sanación. Con la guía de Irma, una profesora entregada y apasionada que se adapta a las necesidades únicas de tu cuerpo, recibirás apoyo en un viaje hacia una mayor fuerza, equilibrio y salud general. Nuestras sesiones de 1 hora y 45 minutos combinan el Ashtanga Vinyasa, que aporta energía, con movimientos somáticos suaves, tanto para miembros experimentados como para principiantes. Cada clase también incluye ejercicios de respiración específicos y relajación profunda para restaurar el cuerpo y la mente. 9,00 € por sesión",
    "detail_es": "Wind Valley Yoga",
    "price": "€9.00",
    "price_pt": "9,00€",
@@ -11110,7 +11090,8 @@
     "yoga"
    ],
    "tags": [
-    "english"
+    "english",
+    "yoga"
    ],
    "phone": "+351 918 439 064",
    "email": "info@windvalleyyoga.com",
