@@ -1,6 +1,6 @@
 {
- "rev": 85,
- "updated": "2026-12-04T11:43:25.000Z",
+ "rev": 86,
+ "updated": "2026-12-04T14:03:49.000Z",
  "events": [
   {
    "id": "ev-2026-10-17-paisagens-onde-fiquei",
@@ -161,20 +161,20 @@
    "name": "Charity Christmas Market, CENTURY 21 Omnia",
    "name_pt": "Mercado de Natal Solidário, CENTURY 21 Omnia",
    "name_es": "Mercado Solidario de Navidad, CENTURY 21 Omnia",
-   "blurb": "CENTURY 21 Omnia holds its Charity Christmas Market on Rua João dos Santos Simões, 10:00–16:00, outside its office at no. 56. Free entry, for all ages and for a good cause. Twelve activities run all day, with no set times: Santa's house, stilt walkers, balloon modelling, bouncy castles, a photo booth, face painting, temporary tattoos and a painting workshop, plus roasted chestnuts, hot chocolate, popcorn and candyfloss to warm up. Cada agência é jurídica e financeiramente independente. Segmento Marcante, Lda · AMI 27118.",
-   "blurb_pt": "A CENTURY 21 Omnia organiza o Mercado de Natal Solidário na Rua João dos Santos Simões, das 10h às 16h, à porta da agência, no n.º 56. Entrada livre, para miúdos e graúdos e por uma boa causa. São 12 atividades durante todo o dia, sem horários fixos: Casa do Pai Natal, artistas de andas, modelagem de balões, insufláveis, photobooth, pinturas faciais, tatuagens temporárias e atelier de pintura, e para aquecer castanhas assadas, chocolate quente, pipocas e algodão doce. Cada agência é jurídica e financeiramente independente. Segmento Marcante, Lda · AMI 27118.",
-   "blurb_es": "CENTURY 21 Omnia organiza su Mercado Solidario de Navidad en la Rua João dos Santos Simões, de 10:00 a 16:00, frente a su oficina, en el n.º 56. Entrada libre, para todas las edades y por una buena causa. Hay 12 actividades durante todo el día, sin horarios fijos: casa de Papá Noel, zancudos, globoflexia, hinchables, photobooth, pintacaras, tatuajes temporales y taller de pintura, y para entrar en calor castañas asadas, chocolate caliente, palomitas y algodón de azúcar. Cada agência é jurídica e financeiramente independente. Segmento Marcante, Lda · AMI 27118.",
+   "blurb": "CENTURY 21 Omnia holds its Charity Christmas Market on Rua João dos Santos Simões, 10:00–16:00, outside its office at no. 56, in partnership with Thomar Honoris and CLDS 5G de Tomar (C.A.S.T. – Centro de Assistência Social de Tomar and the Municipality of Tomar). Free entry, for all ages and for a good cause. Twelve activities run all day, with no set times: Santa's house, stilt walkers, balloon modelling, bouncy castles, a photo booth, face painting, temporary tattoos and a painting workshop. Hot chocolate, popcorn and candyfloss are free; the roasted chestnuts are paid. The CENTURY 21 Omnia Christmas Game opens the same day at vamostomar.pt/natal-omnia: the top score by Sunday 20 December at 23:59 wins a Christmas prize, collected from the office on 23 December. Cada agência é jurídica e financeiramente independente. Segmento Marcante, Lda · AMI 27118.",
+   "blurb_pt": "A CENTURY 21 Omnia organiza o Mercado de Natal Solidário na Rua João dos Santos Simões, das 10h às 16h, à porta da agência, no n.º 56, em parceria com a Thomar Honoris e o CLDS 5G de Tomar (C.A.S.T. – Centro de Assistência Social de Tomar e Município de Tomar). Entrada livre, para miúdos e graúdos e por uma boa causa. São 12 atividades durante todo o dia, sem horários fixos: Casa do Pai Natal, artistas de andas, modelagem de balões, insufláveis, photobooth, pinturas faciais, tatuagens temporárias e atelier de pintura. Chocolate quente, pipocas e algodão doce grátis; as castanhas assadas são pagas. No mesmo dia abre o Jogo de Natal CENTURY 21 Omnia, em vamostomar.pt/natal-omnia: a melhor pontuação até domingo, 20 de dezembro, às 23h59, ganha um prémio de Natal, a levantar na agência a 23 de dezembro. Cada agência é jurídica e financeiramente independente. Segmento Marcante, Lda · AMI 27118.",
+   "blurb_es": "CENTURY 21 Omnia organiza su Mercado Solidario de Navidad en la Rua João dos Santos Simões, de 10:00 a 16:00, frente a su oficina, en el n.º 56, en colaboración con Thomar Honoris y el CLDS 5G de Tomar (C.A.S.T. – Centro de Assistência Social de Tomar y el Ayuntamiento de Tomar). Entrada libre, para todas las edades y por una buena causa. Hay 12 actividades durante todo el día, sin horarios fijos: casa de Papá Noel, zancudos, globoflexia, hinchables, photobooth, pintacaras, tatuajes temporales y taller de pintura. Chocolate caliente, palomitas y algodón de azúcar gratis; las castañas asadas son de pago. Ese día se abre el Juego de Navidad de CENTURY 21 Omnia, en vamostomar.pt/natal-omnia: la mejor puntuación hasta el domingo 20 de diciembre a las 23:59 gana un premio de Navidad, que se recoge en la agencia el 23 de diciembre. Cada agência é jurídica e financeiramente independente. Segmento Marcante, Lda · AMI 27118.",
    "place": "Rua João dos Santos Simões 56, Tomar",
    "place_pt": "Rua João dos Santos Simões 56, Tomar",
    "place_es": "Rua João dos Santos Simões 56, Tomar",
    "time": "10:00",
    "url": "https://www.instagram.com/c21omnia/",
    "maps": "https://maps.app.goo.gl/eXwET4BrTDhmR45u7",
-   "price": "Free",
-   "price_pt": "Entrada livre",
-   "price_es": "Gratis",
+   "price": "Free entry (chestnuts paid)",
+   "price_pt": "Entrada livre (castanhas pagas)",
+   "price_es": "Entrada libre (castañas de pago)",
    "photo": {
-    "src": "data/images/mercado-de-natal-solidario-c21-omnia-poster-20261204.webp"
+    "src": "data/images/mercado-de-natal-solidario-c21-omnia-poster-20261204b.webp"
    }
   },
   {
