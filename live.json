@@ -1,6 +1,6 @@
 {
- "rev": 86,
- "updated": "2026-12-04T14:03:49.000Z",
+ "rev": 87,
+ "updated": "2026-12-04T14:21:52.000Z",
  "events": [
   {
    "id": "ev-2026-10-17-paisagens-onde-fiquei",
@@ -174,7 +174,7 @@
    "price_pt": "Entrada livre (castanhas pagas)",
    "price_es": "Entrada libre (castañas de pago)",
    "photo": {
-    "src": "data/images/mercado-de-natal-solidario-c21-omnia-poster-20261204b.webp"
+    "src": "data/images/mercado-de-natal-solidario-c21-omnia-poster-20261204c.webp"
    }
   },
   {
