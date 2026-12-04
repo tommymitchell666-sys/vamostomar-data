@@ -1,6 +1,6 @@
 {
- "rev": 83,
- "updated": "2026-12-03T17:38:10.000Z",
+ "rev": 84,
+ "updated": "2026-12-04T11:11:41.390Z",
  "events": [
   {
    "id": "ev-2026-10-17-paisagens-onde-fiquei",
@@ -65,23 +65,6 @@
    "place_es": "Complejo Cultural da Levada — Sala Multiusos",
    "venue": "levada-tomar",
    "url": "https://www.cm-tomar.pt/comunicacao/agenda"
-  },
-  {
-   "id": "ev-2026-11-19-duo-contracello",
-   "date": "2026-11-19",
-   "time": "19:15",
-   "name": "Duo Contracello: see sounds, hear movement",
-   "name_pt": "Duo Contracello: Ver Sons, Ouvir Movimentos",
-   "name_es": "Duo Contracello: ver sonidos, oír movimientos",
-   "blurb": "Templo da Música concert: Miguel Rocha (cello) and Adriano Aguiar (double bass) play a selection from their VSOM project, music built on the link between sound, imagination and movement. The dance part is left out in this space.",
-   "blurb_pt": "Concerto do Templo da Música: Miguel Rocha (violoncelo) e Adriano Aguiar (contrabaixo) revisitam o projeto VSOM, música que parte do diálogo entre o som, a imaginação e o movimento. Sem a componente coreográfica, devido ao espaço.",
-   "blurb_es": "Concierto del Templo da Música: Miguel Rocha (violonchelo) y Adriano Aguiar (contrabajo) revisitan su proyecto VSOM, música que nace del diálogo entre sonido, imaginación y movimiento. Sin la parte coreográfica, por el espacio.",
-   "place": "Igreja da Misericórdia",
-   "place_pt": "Igreja da Misericórdia",
-   "place_es": "Igreja da Misericórdia",
-   "venue": "igreja-misericordia",
-   "url": "https://www.cm-tomar.pt/comunicacao/agenda",
-   "dateEnd": null
   },
   {
    "id": "ev-2026-11-21-welcome-to-europe",
@@ -11146,6 +11129,99 @@
     "src": "data/images/ashtanga-yoga-classes-logo-20261126-yd1b.webp",
     "bg": "#dd9205"
    }
+  },
+  {
+   "category": "health",
+   "zone": "centro",
+   "name": "Westcoast Barbershop",
+   "blurb": "WESTCOAST BARBERSHOP – TOMAR\n\nMore than just a barbershop, it's a space dedicated to style, quality and men's grooming! At WestCoast, we offer:\n\n* Modern and personalised haircuts. * Fades and various styles of cuts. * Beard trimming and finishing service. * Attentive service and a relaxed atmosphere. * Professionals dedicated to the satisfaction of every customer. Our goal is to provide a quality experience, valuing each person's style and confidence.",
+   "detail": "Rua da Nabância 6 2300-469 Tomar Portugal",
+   "name_pt": "Westcoast Barbershop",
+   "blurb_pt": "WESTCOAST BARBERSHOP – TOMAR\n\nMais do que uma barbearia, um espaço dedicado ao estilo, à qualidade e ao cuidado masculino!\n\nNa WestCoast, oferecemos:\n\n* Cortes modernos e personalizados.\n* Degradês e diversos estilos de corte.\n* Serviço de barba e acabamento.\n* Atendimento cuidado e ambiente descontraído.\n* Profissionais dedicados à satisfação de cada cliente.\n\nO nosso objetivo é proporcionar uma experiência de qualidade, valorizando o estilo e a confiança de cada pessoa.",
+   "detail_pt": "Rua da Nabância 6 2300-469 Tomar Portugal",
+   "name_es": "Westcoast Barbershop",
+   "blurb_es": "WESTCOAST BARBERSHOP – TOMAR\n\n¡Más que una barbería, un espacio dedicado al estilo, la calidad y el cuidado masculino! En WestCoast, ofrecemos:\n\n* Cortes modernos y personalizados. * Degradados y diversos estilos de corte. * Servicio de afeitado y acabado. * Atención esmerada y ambiente relajado. * Profesionales dedicados a la satisfacción de cada cliente. Nuestro objetivo es ofrecer una experiencia de calidad, valorando el estilo y la confianza de cada persona.",
+   "detail_es": "Rua da Nabância 6 2300-469 Tomar Portugal",
+   "price": "Cabelo 13€, cabelo e barba 20€",
+   "price_pt": "Cabelo 13€, cabelo e barba 20€",
+   "sub": [],
+   "tags": [
+    "hairdresser"
+   ],
+   "phone": "+351 964 682 849",
+   "email": "westcoast2024jt@gmail.com",
+   "links": {
+    "instagram": "https://www.instagram.com/westcoast_barbershop_/",
+    "maps": "https://maps.apple.com/place?address=Rua%20da%20Nab%C3%A2ncia%206,%202300-469%20Tomar,%20Portugal&coordinate=39.601103,-8.402096&name=WestCoast%20barbershop&place-id=I2B1621EB559DD896&map=explore"
+   },
+   "hours": {
+    "1": [
+     [
+      9.5,
+      13
+     ],
+     [
+      15,
+      19
+     ]
+    ],
+    "2": [
+     [
+      9.5,
+      13
+     ],
+     [
+      15,
+      19
+     ]
+    ],
+    "3": [
+     [
+      9.5,
+      13
+     ],
+     [
+      15,
+      19
+     ]
+    ],
+    "4": [
+     [
+      9.5,
+      13
+     ],
+     [
+      15,
+      19
+     ]
+    ],
+    "5": [
+     [
+      9.5,
+      13
+     ],
+     [
+      15,
+      19
+     ]
+    ],
+    "6": [
+     [
+      9.5,
+      13
+     ],
+     [
+      15,
+      19
+     ]
+    ]
+   },
+   "id": "westcoast-barbershop-wt1",
+   "photos": [
+    {
+     "src": "data/images/westcoast-barbershop-20261204-7asz.webp"
+    }
+   ]
   }
  ],
  "patches": {
