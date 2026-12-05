@@ -159,6 +159,9 @@ button.btn{font-family:var(--body);font-size:15px;font-weight:700}
 .xw-body p{margin:4px 0 0;font-size:14px;color:#C9D3E8;line-height:1.45}
 .xw-body small{display:block;margin-top:4px;font-size:12px;color:#9FB0D0}
 .xw-free{display:inline-block;margin-left:8px;font-family:var(--body);font-size:10px;font-weight:800;letter-spacing:.06em;padding:2px 7px;border-radius:999px;background:var(--red);color:#fff;vertical-align:2px}
+.xw-img{margin:4px 0 18px;border:1px solid rgba(217,184,120,.45);border-radius:14px;overflow:hidden;background:#0b1328}
+.xw-img img{display:block;width:100%;height:auto;max-height:340px;object-fit:cover}
+.xw-img figcaption{padding:10px 14px;font-size:13px;color:#C9D3E8;line-height:1.45}
 .xw-guide{margin-top:22px;display:flex;align-items:center;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;background:rgba(255,255,255,.07);border:1px solid rgba(217,184,120,.35);border-radius:14px;padding:16px 20px}
 .xw-guide p{margin:0;font-size:15px;line-height:1.5;color:#fff;max-width:60ch}
 .xw-guide p strong{color:#D9B878}
@@ -722,7 +725,7 @@ function render(){
   }
 
   /* CHRISTMAS THIS WEEK (21 Nov 2026): the season's events this week + a reminder of the guide.
-     d.christmas = {title?, intro?, items:[{when,title,text?,place?,free?,url?}], urls?, cta?, guideText?} */
+     d.christmas = {title?, intro?, image?, items:[{when,title,text?,place?,free?,url?}], urls?, cta?, guideText?} */
   if(d.christmas && !d.soon){
     var xc=d.christmas, xi=(xc.items||[]).slice(0,8);
     var gUrl=(xc.urls&&safeUrl(tr(xc.urls)))||safeUrl(tr(GUIDE));
@@ -731,6 +734,9 @@ function render(){
     xk.push(el("div",{class:"xw-kicker",text:tr(T.xwKick)}));
     xk.push(el("h2",{id:"natal-h"},[(function(){var s=svg(BAUBLE,30,30,"0 0 100 100");s.style.color="#C81E36";return s;})(),tr(xc.title)||tr(T.xwTitle)]));
     if(xc.intro) xk.push(el("p",{class:"xw-intro",text:tr(xc.intro)}));
+    /* Optional picture (5 Dec 2026, Tommy): xc.image = {src, alt:{en,pt,es}, caption?:{en,pt,es}} */
+    var xim=xc.image&&safeImg(typeof xc.image==="string"?xc.image:xc.image.src);
+    if(xim) xk.push(el("figure",{class:"xw-img"},[el("img",{src:xim,alt:tr(xc.image.alt)||"",loading:"lazy"}),xc.image.caption?el("figcaption",{text:tr(xc.image.caption)}):null]));
     if(xi.length) xk.push(el("ul",{class:"xw-list"},xi.map(function(it){
       var t=safeUrl(it.url)?el("a",{href:it.url,rel:"noopener",text:tr(it.title)}):tr(it.title);
       return el("li",null,[el("div",{class:"xw-when",text:tr(it.when)}),el("div",{class:"xw-body"},[
