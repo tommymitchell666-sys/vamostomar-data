@@ -1,417 +1,309 @@
 {
  "schema": 2,
- "date": "2026-11-29",
- "edition": 10,
- "publishAt": "2026-11-29T06:17:59.266Z",
- "generatedAt": "2026-11-28T11:25:19Z",
+ "date": "2026-12-06",
+ "edition": 11,
+ "publishAt": "2026-12-06T08:00:00+00:00",
+ "generatedAt": "2026-12-05T14:21:32Z",
  "theme": "christmas",
  "range": {
-  "en": "29 November – 5 December 2026",
-  "pt": "29 de novembro – 5 de dezembro de 2026",
-  "es": "29 de noviembre – 5 de diciembre de 2026"
+  "en": "6 – 12 December 2026",
+  "pt": "6 – 12 de dezembro de 2026",
+  "es": "6 – 12 de diciembre de 2026"
  },
  "weather": {
-  "source": "IPMA",
+  "source": "MET Norway",
   "note": {
-   "en": "Dry and bright all week, with sunny spells and chilly mornings around 5°C; IPMA expects no rain until at least 6 December.",
-   "pt": "Semana seca e soalheira, com abertas e manhãs frias, por volta dos 5 °C; o IPMA não prevê chuva pelo menos até 6 de dezembro.",
-   "es": "Semana seca y luminosa, con claros y mañanas frías, en torno a 5 °C; el IPMA no prevé lluvia al menos hasta el 6 de diciembre."
+   "en": "Dry and sunny almost all week, with cold mornings down to 3°C; only a chance of light rain on Friday.",
+   "pt": "Semana seca e soalheira quase toda, com manhãs frias até aos 3 °C; só na sexta pode cair alguma chuva fraca.",
+   "es": "Semana seca y soleada casi entera, con mañanas frías de hasta 3 °C; solo el viernes podría caer algo de lluvia débil."
   },
   "days": [
    {
-    "date": "2026-11-29",
-    "icon": "partly",
-    "max": 18,
-    "min": 8,
+    "date": "2026-12-06",
+    "icon": "sun",
+    "max": 16,
+    "min": 4,
     "rain": 0
    },
    {
-    "date": "2026-11-30",
-    "icon": "partly",
+    "date": "2026-12-07",
+    "icon": "sun",
     "max": 16,
+    "min": 7,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-08",
+    "icon": "sun",
+    "max": 15,
     "min": 5,
     "rain": 0
    },
    {
-    "date": "2026-12-01",
-    "icon": "partly",
-    "max": 16,
-    "min": 5,
+    "date": "2026-12-09",
+    "icon": "sun",
+    "max": 13,
+    "min": 3,
     "rain": 0
    },
    {
-    "date": "2026-12-02",
-    "icon": "partly",
-    "max": 16,
-    "min": 6,
+    "date": "2026-12-10",
+    "icon": "sun",
+    "max": 11,
+    "min": 4,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-11",
+    "icon": "rain",
+    "max": 14,
+    "min": 9,
+    "rain": 0.5
+   },
+   {
+    "date": "2026-12-12",
+    "icon": "sun",
+    "max": 13,
+    "min": 7,
     "rain": 0
    }
   ]
  },
+ "cover": {
+  "lines": [
+   {
+    "label": {
+     "en": "Christmas",
+     "pt": "Natal",
+     "es": "Navidad"
+    },
+    "text": {
+     "en": "Santa Cita's Aldeia Natal, Fri–Sun",
+     "pt": "Aldeia Natal em Santa Cita, sex a dom",
+     "es": "Aldea de Navidad en Santa Cita, vie–dom"
+    },
+    "href": "#natal"
+   },
+   {
+    "label": {
+     "en": "The big one",
+     "pt": "Em destaque",
+     "es": "El gran evento"
+    },
+    "text": {
+     "en": "Charity Christmas market on Saturday",
+     "pt": "Mercado de Natal Solidário no sábado",
+     "es": "Mercado solidario de Navidad el sábado"
+    },
+    "href": "#feature"
+   },
+   {
+    "label": {
+     "en": "Don't Miss",
+     "pt": "Não Perca",
+     "es": "No Te Pierdas"
+    },
+    "text": {
+     "en": "Antiques fair at the Mercado, Sun 10:00",
+     "pt": "Feira de velharias no Mercado, dom 10h",
+     "es": "Feria de antigüedades en el Mercado, dom 10:00"
+    },
+    "href": "#dm-h"
+   },
+   {
+    "label": {
+     "en": "News",
+     "pt": "Notícias",
+     "es": "Noticias"
+    },
+    "text": {
+     "en": "Bird flu: three more outbreaks",
+     "pt": "Gripe aviária: mais três focos",
+     "es": "Gripe aviar: tres focos más"
+    },
+    "href": "#nw-h"
+   }
+  ]
+ },
  "spotlight": {
-  "listing": "natal-em-tomar",
+  "listing": "ermida-conceicao",
   "name": {
-   "en": "The Vamos Tomar advent calendar",
-   "pt": "O Calendário do Advento do Vamos Tomar",
-   "es": "El Calendario de Adviento de Vamos Tomar"
+   "en": "Ermida de Nossa Senhora da Conceição",
+   "pt": "Ermida de Nossa Senhora da Conceição",
+   "es": "Ermida de Nossa Senhora da Conceição"
   },
   "dek": {
-   "en": "Door 1 opens on Tuesday: 24 doors, and a free mini-game set in Tomar behind each one.",
-   "pt": "A porta 1 abre na terça: 24 portas, e atrás de cada uma um minijogo gratuito passado em Tomar.",
-   "es": "La puerta 1 se abre el martes: 24 puertas y, detrás de cada una, un minijuego gratuito ambientado en Tomar."
+   "en": "Built as a king's tomb, usually locked: the Renaissance chapel opens for Tuesday's holiday.",
+   "pt": "Pensada para túmulo de um rei e quase sempre fechada: a ermida abre no feriado de terça.",
+   "es": "Pensada como tumba de un rey y casi siempre cerrada: la ermita abre en el festivo del martes."
   },
   "title": {
-   "en": "Twenty-four doors, starting Tuesday",
-   "pt": "Vinte e quatro portas, a partir de terça",
-   "es": "Veinticuatro puertas, desde el martes"
+   "en": "A king's chapel opens its doors",
+   "pt": "A capela de um rei abre as portas",
+   "es": "La capilla de un rey abre sus puertas"
   },
   "story": [
    {
-    "en": "On Tuesday 1 December, a public holiday, the first door of the Vamos Tomar advent calendar opens. From then until Christmas Eve a new door opens every day, and behind each one is a free mini-game set in Tomar.",
-    "pt": "Na terça-feira, 1 de dezembro, dia feriado, abre a primeira porta do Calendário do Advento do Vamos Tomar. A partir daí, até à véspera de Natal, abre uma porta nova todos os dias, e atrás de cada uma há um minijogo gratuito passado em Tomar.",
-    "es": "El martes 1 de diciembre, día festivo, se abre la primera puerta del Calendario de Adviento de Vamos Tomar. Desde entonces y hasta Nochebuena se abre una puerta nueva cada día, y detrás de cada una hay un minijuego gratuito ambientado en Tomar."
+    "en": "Halfway up the slope to the castle and the Convento de Cristo stands a small stone chapel that most people only ever see from the outside. On Tuesday 8 December, the holiday of the Immaculate Conception, the Ermida de Nossa Senhora da Conceição opens to visitors.",
+    "pt": "A meio da encosta que sobe para o castelo e o Convento de Cristo há uma pequena capela de pedra que quase todos só conhecem por fora. Na terça, 8 de dezembro, feriado da Imaculada Conceição, a Ermida de Nossa Senhora da Conceição abre aos visitantes.",
+    "es": "A media ladera de la subida al castillo y al Convento de Cristo hay una pequeña capilla de piedra que casi todos solo conocen por fuera. El martes 8 de diciembre, festivo de la Inmaculada Concepción, la Ermida de Nossa Senhora da Conceição abre a los visitantes."
    },
    {
-    "en": "Missed a day? The earlier doors stay open, so you can catch up whenever you like, and every game keeps its own scoreboard. What's behind each door stays a surprise until the day it opens.",
-    "pt": "Perderam um dia? As portas anteriores continuam abertas, por isso podem pôr-se em dia quando quiserem, e cada jogo tem o seu próprio marcador. O que está atrás de cada porta só se sabe no dia em que abre.",
-    "es": "¿Te perdiste un día? Las puertas anteriores siguen abiertas, así que puedes ponerte al día cuando quieras, y cada juego tiene su propio marcador. Lo que hay detrás de cada puerta es una sorpresa hasta el día en que se abre."
+    "en": "Work began in 1541 to a design by João de Castilho, one of his last projects. It was meant to be the burial place of King João III, but he ended up in the Jerónimos monastery in Lisbon. The works were finished in 1573.",
+    "pt": "As obras começaram em 1541, com projeto de João de Castilho, num dos seus últimos trabalhos. Era para ser o panteão de D. João III, mas o rei acabou sepultado no Mosteiro dos Jerónimos, em Lisboa. A obra ficou concluída em 1573.",
+    "es": "Las obras empezaron en 1541, con proyecto de João de Castilho, uno de sus últimos trabajos. Iba a ser el panteón del rey João III, pero acabó enterrado en el monasterio de los Jerónimos, en Lisboa. La obra se terminó en 1573."
    },
    {
-    "en": "The last one, door 24, is a surprise for Christmas Eve.",
-    "pt": "A última, a porta 24, é uma surpresa para a véspera de Natal.",
-    "es": "La última, la puerta 24, es una sorpresa para Nochebuena."
+    "en": "Outside it is plain and sober; inside, six columns with Corinthian capitals hold up the vault. It has been a national monument since 1910.",
+    "pt": "Por fora é simples e sóbria; por dentro, seis colunas de capitéis coríntios sustentam a abóbada. É monumento nacional desde 1910.",
+    "es": "Por fuera es sencilla y sobria; por dentro, seis columnas de capiteles corintios sostienen la bóveda. Es monumento nacional desde 1910."
    },
    {
-    "en": "Follow @vamostomarinsta to see each door open, and keep our Christmas guide handy for everything else on in Tomar until 10 January.",
-    "pt": "Sigam o @vamostomarinsta para ver cada porta abrir, e tenham à mão o nosso guia de Natal para tudo o resto que há em Tomar até 10 de janeiro.",
-    "es": "Sigue @vamostomarinsta para ver abrirse cada puerta, y ten a mano nuestra guía de Navidad para todo lo demás que hay en Tomar hasta el 10 de enero."
+    "en": "Go on Tuesday between 10:00 and 12:30 or 14:00 and 16:00, and make a morning of it: the walk carries on up the hill to the castle and the Convento.",
+    "pt": "Apareçam na terça, das 10h00 às 12h30 ou das 14h00 às 16h00, e façam disso uma manhã: o caminho continua encosta acima até ao castelo e ao Convento.",
+    "es": "Id el martes, de 10:00 a 12:30 o de 14:00 a 16:00, y aprovechad la mañana: el camino sigue cuesta arriba hasta el castillo y el Convento."
    }
   ],
-  "photo": "https://vamostomar.pt/data/images/advent-calendar-castle-cover-20261129.webp",
+  "photo": "https://vamostomar.pt/data/images/ermida-conceicao-cover-20261206.webp",
   "photoAlt": {
-   "en": "A handcrafted wooden version of the Vamos Tomar advent calendar on a granite wall, with Tomar's Templar castle and its cypress trees behind",
-   "pt": "Uma versão em madeira, feita à mão, do Calendário do Advento do Vamos Tomar, num muro de granito, com o castelo templário de Tomar e os seus ciprestes ao fundo",
-   "es": "Una versión de madera, hecha a mano, del Calendario de Adviento de Vamos Tomar sobre un muro de granito, con el castillo templario de Tomar y sus cipreses al fondo"
+   "en": "A small Renaissance stone chapel on a terrace among olive trees and cypresses, with a hilltop castle behind (illustration)",
+   "pt": "Uma pequena capela renascentista de pedra num terraço entre oliveiras e ciprestes, com um castelo no alto ao fundo (ilustração)",
+   "es": "Una pequeña capilla renacentista de piedra en una terraza entre olivos y cipreses, con un castillo en lo alto al fondo (ilustración)"
   },
   "facts": [
    {
     "k": {
-     "en": "Opens",
-     "pt": "Abre",
-     "es": "Abre"
+     "en": "Begun",
+     "pt": "Início",
+     "es": "Inicio"
     },
     "v": {
-     "en": "Tue 1 December",
-     "pt": "Ter 1 de dezembro",
-     "es": "Mar 1 de diciembre"
+     "en": "1541",
+     "pt": "1541",
+     "es": "1541"
     }
    },
    {
     "k": {
-     "en": "Doors",
-     "pt": "Portas",
-     "es": "Puertas"
+     "en": "Architect",
+     "pt": "Arquiteto",
+     "es": "Arquitecto"
     },
     "v": {
-     "en": "24, one a day",
-     "pt": "24, uma por dia",
-     "es": "24, una al día"
+     "en": "João de Castilho",
+     "pt": "João de Castilho",
+     "es": "João de Castilho"
     }
    },
    {
     "k": {
-     "en": "Price",
-     "pt": "Preço",
-     "es": "Precio"
+     "en": "Status",
+     "pt": "Classificação",
+     "es": "Categoría"
     },
     "v": {
-     "en": "Free",
-     "pt": "Gratuito",
-     "es": "Gratis"
+     "en": "National monument, 1910",
+     "pt": "Monumento nacional, 1910",
+     "es": "Monumento nacional, 1910"
     }
    },
    {
     "k": {
-     "en": "Missed one?",
-     "pt": "Perdeu uma?",
-     "es": "¿Te perdiste una?"
+     "en": "Open",
+     "pt": "Aberta",
+     "es": "Abierta"
     },
     "v": {
-     "en": "Earlier doors stay open",
-     "pt": "As anteriores ficam abertas",
-     "es": "Las anteriores siguen abiertas"
+     "en": "Tue 8 Dec · 10:00–12:30, 14:00–16:00",
+     "pt": "Ter 8 dez · 10h–12h30, 14h–16h",
+     "es": "Mar 8 dic · 10:00–12:30, 14:00–16:00"
     }
    }
   ],
   "tags": [
    {
-    "en": "Christmas",
-    "pt": "Natal",
-    "es": "Navidad"
+    "en": "Heritage",
+    "pt": "Património",
+    "es": "Patrimonio"
    },
    {
-    "en": "Games",
-    "pt": "Jogos",
-    "es": "Juegos"
+    "en": "Renaissance",
+    "pt": "Renascimento",
+    "es": "Renacimiento"
    },
    {
-    "en": "Free",
-    "pt": "Gratuito",
-    "es": "Gratis"
-   },
-   {
-    "en": "Family",
-    "pt": "Família",
-    "es": "Familia"
+    "en": "Holiday",
+    "pt": "Feriado",
+    "es": "Festivo"
    }
   ],
-  "url": "https://instagram.com/vamostomarinsta",
-  "cta": {
-   "en": "Follow @vamostomarinsta",
-   "pt": "Seguir o @vamostomarinsta",
-   "es": "Seguir a @vamostomarinsta"
+  "url": "https://vamostomar.pt/#/see/ermida-conceicao",
+  "links": {
+   "maps": "https://www.google.com/maps/search/?api=1&query=Ermida+de+Nossa+Senhora+da+Conceicao+Tomar"
   },
-  "sources": []
+  "sources": [
+   {
+    "name": "O Templário",
+    "url": "https://otemplario.pt/ermida-de-nossa-senhora-da-conceicao-abre-ao-publico-no-feriado-de-8-de-dezembro/"
+   },
+   {
+    "name": "Turismo de Tomar",
+    "url": "https://turismo.cm-tomar.pt/en/poi/ermida-de-nossa-senhora-da-conceicao"
+   },
+   {
+    "name": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Hermitage_of_Nossa_Senhora_da_Concei%C3%A7%C3%A3o_(Tomar)"
+   }
+  ]
  },
  "feature": {
   "title": {
-   "en": "Tomar switches on Christmas",
-   "pt": "Tomar acende o Natal",
-   "es": "Tomar enciende la Navidad"
+   "en": "A charity Christmas market on Saturday",
+   "pt": "Mercado de Natal Solidário no sábado",
+   "es": "Mercado solidario de Navidad el sábado"
   },
   "text": {
-   "en": "The Christmas lights go on Monday at 21:00 in the Praça da República, with the St. Dominic's Gospel Choir. On Tuesday's holiday the Estação Natal opens in the Várzea Grande (ceremony 10:40), with a tent holding a natural ice rink, Father Christmas's house, a train and a carousel. Entry is free; rides take a €5 day wristband.",
-   "pt": "As luzes de Natal acendem-se na segunda, às 21h00, na Praça da República, com o St. Dominic's Gospel Choir. No feriado de terça abre a Estação Natal na Várzea Grande (cerimónia às 10h40), com uma tenda com pista de gelo natural, a casa do Pai Natal, um comboio e um carrossel. A entrada é livre; as diversões pedem uma pulseira diária de 5 €.",
-   "es": "Las luces de Navidad se encienden el lunes a las 21:00 en la Praça da República, con el St. Dominic's Gospel Choir. En el festivo del martes abre la Estação Natal en la Várzea Grande (ceremonia a las 10:40), con una carpa con pista de hielo natural, la casa de Papá Noel, un tren y un carrusel. La entrada es libre; las atracciones piden una pulsera diaria de 5 €."
+   "en": "CENTURY 21 Omnia fills the Rua João dos Santos Simões on Saturday from 10:00 to 16:00, with Thomar Honoris and CLDS 5G de Tomar: Santa's house, stilt walkers, bouncy castles, face painting and medieval dances. Free entry, free popcorn and candyfloss (chestnuts are paid). The CENTURY 21 Omnia Christmas Game opens the same day at vamostomar.pt/natal-omnia.",
+   "pt": "A CENTURY 21 Omnia enche a Rua João dos Santos Simões no sábado, das 10h às 16h, com a Thomar Honoris e o CLDS 5G de Tomar: casa do Pai Natal, andas, insufláveis, pinturas faciais e danças medievais. Entrada livre, pipocas e algodão doce grátis (as castanhas são pagas). No mesmo dia abre o Jogo de Natal CENTURY 21 Omnia, em vamostomar.pt/natal-omnia.",
+   "es": "CENTURY 21 Omnia llena la Rua João dos Santos Simões el sábado, de 10:00 a 16:00, con Thomar Honoris y el CLDS 5G de Tomar: casa de Papá Noel, zancudos, hinchables, pintacaras y danzas medievales. Entrada libre, palomitas y algodón de azúcar gratis (las castañas son de pago). Ese día abre el Juego de Navidad de CENTURY 21 Omnia, en vamostomar.pt/natal-omnia."
   },
   "cta": {
-   "en": "Opening days and hours",
-   "pt": "Dias e horários",
-   "es": "Días y horarios"
+   "en": "See it in What's On",
+   "pt": "Ver na agenda",
+   "es": "Ver en la agenda"
   },
-  "url": "https://vamostomar.pt/pt/natal-em-tomar/#estacao",
+  "url": "https://vamostomar.pt/#/events",
   "badge": {
-   "big": "1",
+   "big": "12",
    "small": {
-    "en": "December · Estação Natal",
-    "pt": "Dezembro · Estação Natal",
-    "es": "Diciembre · Estação Natal"
+    "en": "December · Charity market",
+    "pt": "Dezembro · Mercado solidário",
+    "es": "Diciembre · Mercado solidario"
    },
    "date": {
-    "en": "Lights on Mon 30 Nov",
-    "pt": "Luzes seg 30 nov",
-    "es": "Luces lun 30 nov"
+    "en": "Sat · 10:00–16:00",
+    "pt": "Sáb · 10h–16h",
+    "es": "Sáb · 10:00–16:00"
    }
   }
  },
- "events": [
-  {
-   "date": "2026-11-29",
-   "dateEnd": null,
-   "time": "09:30",
-   "featured": true,
-   "free": false,
-   "icon": "sport",
-   "photo": "https://vamostomar.pt/data/images/templarios-rally-classic-poster-20261128.webp",
-   "url": "https://tomarnarede.pt/destaque/templarios-rally-classic-leva-a-emocao-dos-ralis-a-tres-concelhos-da-regiao-nos-dias-28-e-29/",
-   "when": {
-    "en": "Sunday 29 Nov · 09:30",
-    "pt": "Domingo 29 nov · 09:30",
-    "es": "Domingo 29 nov · 09:30"
-   },
-   "title": {
-    "en": "Templários Rally Classic, final day",
-    "pt": "Templários Rally Classic, último dia",
-    "es": "Templários Rally Classic, último día"
-   },
-   "text": {
-    "en": "Classic rally cars leave the Várzea Grande at 09:30 for the Brasões stage (09:57, 11:20); finish in Tomar 11:40. Watch from marked areas.",
-    "pt": "Os clássicos partem da Várzea Grande às 9h30 para o troço de Brasões (9h57 e 11h20); chegada a Tomar às 11h40. Só nas zonas de público.",
-    "es": "Los clásicos salen de la Várzea Grande a las 9:30 hacia el tramo de Brasões (9:57 y 11:20); llegada a Tomar a las 11:40. Solo en zonas de público."
-   },
-   "place": {
-    "en": "Várzea Grande · Brasões",
-    "pt": "Várzea Grande · Brasões",
-    "es": "Várzea Grande · Brasões"
-   }
-  },
-  {
-   "date": "2026-12-01",
-   "dateEnd": null,
-   "time": "17:00",
-   "featured": false,
-   "free": true,
-   "icon": "stage",
-   "photo": "https://vamostomar.pt/data/images/caminho-de-cabras-20261129.webp",
-   "url": "https://cineteatro.cm-tomar.pt/caminho-de-cabras--teatro-radiofonico-",
-   "when": {
-    "en": "Tuesday 1 Dec · 17:00",
-    "pt": "Terça 1 dez · 17:00",
-    "es": "Martes 1 dic · 17:00"
-   },
-   "title": {
-    "en": "«Caminho de Cabras», radio theatre on stage",
-    "pt": "«Caminho de Cabras», teatro radiofónico",
-    "es": "«Caminho de Cabras», teatro radiofónico"
-   },
-   "text": {
-    "en": "CASIMIRA's radio play built from the stories of Carvalheiro, Curvaceiras and Sobral. Free entry, 90 min, age 6+.",
-    "pt": "A peça radiofónica da CASIMIRA feita das histórias de Carvalheiro, Curvaceiras e Sobral. Entrada livre, 90 min, M/6.",
-    "es": "La obra radiofónica de CASIMIRA hecha con las historias de Carvalheiro, Curvaceiras y Sobral. Entrada libre, 90 min, +6."
-   },
-   "place": {
-    "en": "Cine-Teatro Paraíso",
-    "pt": "Cine-Teatro Paraíso",
-    "es": "Cine-Teatro Paraíso"
-   }
-  },
-  {
-   "date": "2026-12-03",
-   "dateEnd": null,
-   "time": "19:15",
-   "featured": false,
-   "free": false,
-   "icon": "music",
-   "photo": "https://vamostomar.pt/data/images/chalumeau-baixao-20261129.webp",
-   "url": null,
-   "when": {
-    "en": "Thursday 3 Dec · 19:15",
-    "pt": "Quinta 3 dez · 19:15",
-    "es": "Jueves 3 dic · 19:15"
-   },
-   "title": {
-    "en": "«Histórias de Chalumeau e Baixão»",
-    "pt": "«Histórias de Chalumeau e Baixão»",
-    "es": "«Histórias de Chalumeau e Baixão»"
-   },
-   "text": {
-    "en": "Early music: the ancestors of the clarinet and bassoon in 17th- and 18th-century chamber music.",
-    "pt": "Música antiga: os antepassados do clarinete e do fagote na música de câmara dos séculos XVII e XVIII.",
-    "es": "Música antigua: los antepasados del clarinete y el fagot en la música de cámara de los siglos XVII y XVIII."
-   },
-   "place": {
-    "en": "Igreja da Misericórdia",
-    "pt": "Igreja da Misericórdia",
-    "es": "Igreja da Misericórdia"
-   }
-  },
-  {
-   "date": "2026-12-04",
-   "dateEnd": null,
-   "time": "21:30",
-   "featured": false,
-   "free": false,
-   "icon": "music",
-   "photo": "https://vamostomar.pt/data/images/harold-20261129.webp",
-   "url": "https://cineteatro.cm-tomar.pt/harold--",
-   "when": {
-    "en": "Friday 4 Dec · 21:30",
-    "pt": "Sexta 4 dez · 21:30",
-    "es": "Viernes 4 dic · 21:30"
-   },
-   "title": {
-    "en": "Harold, live",
-    "pt": "Harold ao vivo",
-    "es": "Harold en directo"
-   },
-   "text": {
-    "en": "The GROGNation hip-hop artist brings his solo album «O Último Malmequer». €5, 70 min.",
-    "pt": "O rapper dos GROGNation traz o álbum a solo «O Último Malmequer». 5 €, 70 min.",
-    "es": "El rapero de GROGNation trae su álbum en solitario «O Último Malmequer». 5 €, 70 min."
-   },
-   "place": {
-    "en": "Cine-Teatro Paraíso",
-    "pt": "Cine-Teatro Paraíso",
-    "es": "Cine-Teatro Paraíso"
-   }
-  }
- ],
  "christmas": {
   "intro": {
-   "en": "Longra and Junceira get things going on Sunday; on Tuesday's holiday the Estação Natal and door 1 of the advent calendar both open.",
-   "pt": "A Longra e a Junceira dão o pontapé de saída no domingo; no feriado de terça abrem a Estação Natal e a porta 1 do Calendário do Advento.",
-   "es": "Longra y Junceira abren la temporada el domingo; en el festivo del martes abren la Estação Natal y la puerta 1 del Calendario de Adviento."
+   "en": "A holiday on Tuesday, Santa Cita's village Christmas from Friday, and the Estação Natal open five days out of seven.",
+   "pt": "Feriado na terça, o Natal da aldeia de Santa Cita a partir de sexta e a Estação Natal aberta cinco dias em sete.",
+   "es": "Festivo el martes, la Navidad de la aldea de Santa Cita desde el viernes y la Estação Natal abierta cinco días de siete."
   },
   "items": [
    {
     "when": {
-     "en": "Sun 29 Nov · 10:00",
-     "pt": "Dom 29 nov · 10:00",
-     "es": "Dom 29 nov · 10:00"
+     "en": "Sun 6 – Sat 12 Dec",
+     "pt": "Dom 6 – Sáb 12 dez",
+     "es": "Dom 6 – Sáb 12 dic"
     },
     "title": {
-     "en": "Christmas walk in Vale do Calvo",
-     "pt": "Caminhada de Natal em Vale do Calvo",
-     "es": "Caminata de Navidad en Vale do Calvo"
-    },
-    "text": {
-     "en": "A Christmas walk organised by the Vale do Calvo school's parents' association.",
-     "pt": "Caminhada de Natal organizada pela Associação de Pais da EB1/JI de Vale do Calvo.",
-     "es": "Caminata de Navidad organizada por la asociación de padres de la escuela de Vale do Calvo."
-    },
-    "place": {
-     "en": "Vale do Calvo, Beselga",
-     "pt": "Vale do Calvo, Beselga",
-     "es": "Vale do Calvo, Beselga"
-    }
-   },
-   {
-    "when": {
-     "en": "Sun 29 Nov · 11:00",
-     "pt": "Dom 29 nov · 11:00",
-     "es": "Dom 29 nov · 11:00"
-    },
-    "title": {
-     "en": "5th Natal na Longra market",
-     "pt": "5.º Mercado de Natal na Longra",
-     "es": "5.º Mercado de Navidad en Longra"
-    },
-    "text": {
-     "en": "Stalls, food and a nativity scene; Father Christmas at 12:00 and 16:00, children's dances at 14:00.",
-     "pt": "Bancas, comes e bebes e presépio; Pai Natal às 12h00 e 16h00, danças infantis às 14h00.",
-     "es": "Puestos, comida y belén; Papá Noel a las 12:00 y 16:00, bailes infantiles a las 14:00."
-    },
-    "place": {
-     "en": "Longra, Beselga",
-     "pt": "Longra, Beselga",
-     "es": "Longra, Beselga"
-    },
-    "free": true,
-    "url": "https://www.cidadetomar.pt/2026/11/27/freguesias/longra-acolhe-5-a-edicao-do-mercado-de-natal-este-domingo/"
-   },
-   {
-    "when": {
-     "en": "Sun 29 Nov · 14:00",
-     "pt": "Dom 29 nov · 14:00",
-     "es": "Dom 29 nov · 14:00"
-    },
-    "title": {
-     "en": "Junceira Christmas market",
-     "pt": "Mercadinho de Natal da Junceira",
-     "es": "Mercadillo de Navidad de Junceira"
-    },
-    "text": {
-     "en": "A small village Christmas market, 14:00–18:30.",
-     "pt": "Um mercadinho de Natal de aldeia, das 14h00 às 18h30.",
-     "es": "Un pequeño mercadillo navideño de aldea, de 14:00 a 18:30."
-    },
-    "place": {
-     "en": "Associação da Junceira",
-     "pt": "Associação da Junceira",
-     "es": "Associação da Junceira"
-    },
-    "free": true
-   },
-   {
-    "when": {
-     "en": "Tue 1 – Sat 5 Dec",
-     "pt": "Ter 1 – Sáb 5 dez",
-     "es": "Mar 1 – Sáb 5 dic"
-    },
-    "title": {
-     "en": "Advent calendar: doors 1–5",
-     "pt": "Calendário do Advento: portas 1 a 5",
-     "es": "Calendario de Adviento: puertas 1 a 5"
+     "en": "Advent calendar: doors 6–12",
+     "pt": "Calendário do Advento: portas 6 a 12",
+     "es": "Calendario de Adviento: puertas 6 a 12"
     },
     "text": {
      "en": "A new free mini-game set in Tomar every day; earlier doors stay open.",
@@ -428,19 +320,19 @@
    },
    {
     "when": {
-     "en": "Tue 1, Fri 4, Sat 5 Dec",
-     "pt": "Ter 1, Sex 4, Sáb 5 dez",
-     "es": "Mar 1, Vie 4, Sáb 5 dic"
+     "en": "Sun 6, Mon 7, Tue 8, Fri 11, Sat 12",
+     "pt": "Dom 6, Seg 7, Ter 8, Sex 11, Sáb 12",
+     "es": "Dom 6, Lun 7, Mar 8, Vie 11, Sáb 12"
     },
     "title": {
-     "en": "Estação Natal: this week's opening hours",
+     "en": "Estação Natal: this week's hours",
      "pt": "Estação Natal: horários desta semana",
      "es": "Estação Natal: horarios de esta semana"
     },
     "text": {
-     "en": "Open Tue 1 11:00–20:00, Fri 4 and Sat 5 11:00–23:00; closed Wed and Thu. Free entry, €5 ride wristband.",
-     "pt": "Aberta ter 1 das 11h00 às 20h00, sex 4 e sáb 5 das 11h00 às 23h00; fechada qua e qui. Entrada livre, pulseira de 5 €.",
-     "es": "Abierta mar 1 de 11:00 a 20:00, vie 4 y sáb 5 de 11:00 a 23:00; cerrada mié y jue. Entrada libre, pulsera de 5 €."
+     "en": "Sun & Tue 11:00–20:00, Mon 16:00–23:00, Fri & Sat 11:00–23:00; closed Wed & Thu. €5 ride wristband.",
+     "pt": "Dom e ter 11h–20h, seg 16h–23h, sex e sáb 11h–23h; fechada qua e qui. Pulseira de 5 €.",
+     "es": "Dom y mar 11:00–20:00, lun 16:00–23:00, vie y sáb 11:00–23:00; cerrada mié y jue. Pulsera de 5 €."
     },
     "place": {
      "en": "Várzea Grande",
@@ -452,297 +344,383 @@
    },
    {
     "when": {
-     "en": "Sat 5 – Sun 6 Dec",
-     "pt": "Sáb 5 – Dom 6 dez",
-     "es": "Sáb 5 – Dom 6 dic"
+     "en": "Until Sun 13 Dec · 10:00–19:00",
+     "pt": "Até dom 13 dez · 10h–19h",
+     "es": "Hasta dom 13 dic · 10:00–19:00"
     },
     "title": {
-     "en": "Mercado da Estrelinha, Christmas edition",
-     "pt": "Mercado da Estrelinha, edição de Natal",
-     "es": "Mercado da Estrelinha, edición de Navidad"
+     "en": "CIRE's Christmas shop",
+     "pt": "Loja de Natal do CIRE",
+     "es": "Tienda de Navidad del CIRE"
     },
     "text": {
-     "en": "The parish's Christmas street market with music; 2026 hours still to be confirmed.",
-     "pt": "O mercado de rua de Natal da junta, com música; horário de 2026 ainda por confirmar.",
-     "es": "El mercadillo navideño de la junta, con música; horario de 2026 aún por confirmar."
+     "en": "Wooden trees, nativity scenes, angels and ornaments made at CIRE.",
+     "pt": "Árvores de madeira, presépios, anjos e enfeites feitos no CIRE.",
+     "es": "Árboles de madera, belenes, ángeles y adornos hechos en el CIRE."
     },
     "place": {
-     "en": "Tomar town centre",
-     "pt": "Centro de Tomar",
-     "es": "Centro de Tomar"
+     "en": "Travessa Jácome Ratton",
+     "pt": "Travessa Jácome Ratton",
+     "es": "Travessa Jácome Ratton"
+    },
+    "url": "https://www.cidadetomar.pt/2026/12/04/sociedade/cire-ja-abriu-a-sua-loja-de-natal-na-travessa-jacome-ratton/"
+   },
+   {
+    "when": {
+     "en": "Tue 8 Dec",
+     "pt": "Ter 8 dez",
+     "es": "Mar 8 dic"
+    },
+    "title": {
+     "en": "Festa do 8 de Dezembro, Linhaceira",
+     "pt": "Festa do 8 de Dezembro, Linhaceira",
+     "es": "Festa do 8 de Dezembro, Linhaceira"
+    },
+    "text": {
+     "en": "The village's holiday festa; date still to be confirmed.",
+     "pt": "A festa do feriado na aldeia; data ainda por confirmar.",
+     "es": "La fiesta del festivo en la aldea; fecha aún por confirmar."
+    },
+    "place": {
+     "en": "Linhaceira",
+     "pt": "Linhaceira",
+     "es": "Linhaceira"
     },
     "free": true,
-    "url": "https://www.freg-sjoaosmaria-tomar.pt/"
+    "url": "https://vamostomar.pt/pt/natal-em-tomar/"
+   },
+   {
+    "when": {
+     "en": "Fri 11 – Sun 13 Dec",
+     "pt": "Sex 11 – Dom 13 dez",
+     "es": "Vie 11 – Dom 13 dic"
+    },
+    "title": {
+     "en": "Santa Cita – Aldeia Natal, 6th edition",
+     "pt": "Santa Cita – Aldeia Natal, 6.ª edição",
+     "es": "Santa Cita – Aldea de Navidad, 6.ª edición"
+    },
+    "text": {
+     "en": "Three days of village Christmas on the Rua da Feira; programme on the organisers' Facebook.",
+     "pt": "Três dias de Natal na aldeia, na Rua da Feira; programa no Facebook da organização.",
+     "es": "Tres días de Navidad en la aldea, en la Rua da Feira; programa en el Facebook de la organización."
+    },
+    "place": {
+     "en": "Rua da Feira, Santa Cita",
+     "pt": "Rua da Feira, Santa Cita",
+     "es": "Rua da Feira, Santa Cita"
+    },
+    "free": true,
+    "url": "https://www.facebook.com/aldeianatal.santacita/"
    }
-  ]
+  ],
+  "image": {
+   "src": "https://vamostomar.pt/data/images/advent-games-20261206.webp",
+   "alt": {
+    "en": "Screenshots of the advent calendar's first five games: spot the difference, present memory, flying sleigh, the Manueline doorway puzzle and stacking the Tabuleiro",
+    "pt": "Capturas dos cinco primeiros jogos do Calendário do Advento: descobre as diferenças, memória de presentes, trenó voador, o portal manuelino e monta o Tabuleiro",
+    "es": "Capturas de los cinco primeros juegos del Calendario de Adviento: encuentra las diferencias, memoria de regalos, trineo volador, el portal manuelino y monta el Tabuleiro"
+   },
+   "caption": {
+    "en": "Doors 1–5 mid-game: three differences found in the Praça, pairs matched in present memory, the sleigh past its third wall, the Manueline doorway half-solved and a four-layer Tabuleiro. A new game every day this week.",
+    "pt": "As portas 1 a 5 a meio do jogo: três diferenças na Praça, pares encontrados na memória de presentes, o trenó já na terceira muralha, o portal manuelino a meio e um Tabuleiro com quatro camadas. Esta semana há um jogo novo todos os dias.",
+    "es": "Las puertas 1 a 5 en plena partida: tres diferencias en la Praça, parejas en la memoria de regalos, el trineo ya en la tercera muralla, el portal manuelino a medias y un Tabuleiro de cuatro capas. Esta semana, un juego nuevo cada día."
+   }
+  }
  },
+ "events": [
+  {
+   "date": "2026-12-06",
+   "dateEnd": null,
+   "time": "10:00",
+   "featured": true,
+   "free": false,
+   "icon": "market",
+   "photo": "https://vamostomar.pt/data/images/feira-velharias-20261206.webp",
+   "url": "https://vamostomar.pt/pt/natal-em-tomar/",
+   "when": {
+    "en": "Sunday 6 Dec · 10:00",
+    "pt": "Domingo 6 dez · 10:00",
+    "es": "Domingo 6 dic · 10:00"
+   },
+   "title": {
+    "en": "Arts, collectables and antiques fair",
+    "pt": "Feira de Artes, Colecionismo e Velharias",
+    "es": "Feria de arte, coleccionismo y antigüedades"
+   },
+   "text": {
+    "en": "Old books, tiles, coins and curios from 10:00 at the Mercado Municipal. A good Sunday-morning browse.",
+    "pt": "Livros antigos, azulejos, moedas e curiosidades a partir das 10h no Mercado Municipal. Um bom passeio de domingo.",
+    "es": "Libros antiguos, azulejos, monedas y curiosidades desde las 10:00 en el Mercado Municipal. Un buen paseo de domingo."
+   },
+   "place": {
+    "en": "Mercado Municipal",
+    "pt": "Mercado Municipal",
+    "es": "Mercado Municipal"
+   }
+  },
+  {
+   "date": "2026-10-31",
+   "dateEnd": "2026-12-27",
+   "time": null,
+   "featured": false,
+   "free": false,
+   "icon": "stage",
+   "photo": "https://vamostomar.pt/data/images/sitios-da-palavra-20261206.webp",
+   "url": "https://www.cm-tomar.pt/comunicacao/agenda",
+   "when": {
+    "en": "All week, Tue–Sun · 10:00–12:00, 14:00–17:00",
+    "pt": "Toda a semana, ter a dom · 10h–12h, 14h–17h",
+    "es": "Toda la semana, mar–dom · 10:00–12:00, 14:00–17:00"
+   },
+   "title": {
+    "en": "«Sítios da Palavra», 14 artists",
+    "pt": "«Sítios da Palavra», 14 artistas",
+    "es": "«Sítios da Palavra», 14 artistas"
+   },
+   "text": {
+    "en": "Writing and the printed sign, from Tomar's printing and newspaper past to today. Closed Mondays; on until 27 Dec.",
+    "pt": "A escrita e o signo gráfico, do passado tipográfico e jornalístico de Tomar aos dias de hoje. Fecha à segunda; até 27 dez.",
+    "es": "La escritura y el signo gráfico, del pasado tipográfico y periodístico de Tomar a hoy. Cierra los lunes; hasta el 27 dic."
+   },
+   "place": {
+    "en": "Complexo Cultural da Levada",
+    "pt": "Complexo Cultural da Levada",
+    "es": "Complejo Cultural da Levada"
+   }
+  },
+  {
+   "date": "2026-12-12",
+   "dateEnd": null,
+   "time": "10:00",
+   "featured": false,
+   "free": false,
+   "icon": "landmark",
+   "photo": "https://vamostomar.pt/data/images/50-anos-autarquicas-20261206.webp",
+   "url": "https://otemplario.pt/tomar-assinala-50-anos-das-primeiras-eleicoes-autarquicas-com-homenagem-aos-eleitos-locais/",
+   "when": {
+    "en": "Saturday 12 Dec · 10:00",
+    "pt": "Sábado 12 dez · 10:00",
+    "es": "Sábado 12 dic · 10:00"
+   },
+   "title": {
+    "en": "50 years of local democracy",
+    "pt": "50 anos de poder local democrático",
+    "es": "50 años de poder local democrático"
+   },
+   "text": {
+    "en": "A public session of the Assembleia Municipal, 50 years to the day after the first local elections: documentary, exhibition, tributes.",
+    "pt": "Sessão pública da Assembleia Municipal, 50 anos após as primeiras autárquicas: documentário, exposição e homenagens.",
+    "es": "Sesión pública de la Assembleia Municipal, 50 años después de las primeras elecciones locales: documental, exposición y homenajes."
+   },
+   "place": {
+    "en": "Biblioteca Municipal",
+    "pt": "Biblioteca Municipal",
+    "es": "Biblioteca Municipal"
+   }
+  }
+ ],
  "news": [
   {
    "cat": "environment",
    "src": "Rádio Hertz",
-   "url": "https://radiohertz.pt/tomar-atencao-municipio-alerta-para-medidas-de-prevencao-apos-confirmacao-de-gripe-aviaria-em-paialvo/",
+   "url": "https://radiohertz.pt/tomar-gripe-aviaria-estao-confirmados-mais-tres-focos-no-concelho-num-total-aproximado-as-300-mil-aves-infetadas/",
    "head": {
-    "en": "Bird flu in Paialvo: keep backyard birds under cover",
-    "pt": "Gripe aviária em Paialvo: aves de capoeira resguardadas",
-    "es": "Gripe aviar en Paialvo: aves de corral a cubierto"
+    "en": "Bird flu: three more outbreaks on Tomar farms",
+    "pt": "Gripe aviária: mais três focos em explorações do concelho",
+    "es": "Gripe aviar: tres focos más en granjas de Tomar"
    },
    "body": {
-    "en": "An outbreak at a Paialvo farm brought a 10 km restriction zone. Keep birds covered, don't move them, and report sudden deaths to the DGAV.",
-    "pt": "Um foco numa exploração de Paialvo levou a uma zona de restrição de 10 km. Resguardem as aves, não as movimentem e avisem a DGAV de mortes súbitas.",
-    "es": "Un foco en una granja de Paialvo trajo una zona de restricción de 10 km. Mantén las aves a cubierto, no las muevas y avisa a la DGAV de muertes súbitas."
-   }
-  },
-  {
-   "cat": "community",
-   "src": "Jornal Cidade de Tomar",
-   "url": "https://www.cidadetomar.pt/2026/11/27/destaque/cdu-recolhe-perto-de-mil-assinaturas-para-ctt-de-qualidade-e-informa-que-foram-contratados-oito-trabalhadores-a-prazo/",
-   "head": {
-    "en": "Late post: nearly 1,000 signatures for a better CTT",
-    "pt": "Correio atrasado: quase mil assinaturas por melhores CTT",
-    "es": "Correo con retraso: casi mil firmas por unos CTT mejores"
-   },
-   "body": {
-    "en": "The CDU gathered signatures at the market. It says CTT has hired about eight fixed-term staff, which is clearing the backlog, but wants it to last.",
-    "pt": "A CDU recolheu assinaturas no mercado. Diz que os CTT contrataram cerca de oito trabalhadores a prazo, o que ajuda a pôr o correio em dia, mas quer garantias.",
-    "es": "La CDU recogió firmas en el mercado. Dice que CTT ha contratado unos ocho trabajadores temporales, lo que ayuda a ponerse al día, pero pide garantías."
+    "en": "The DGAV has confirmed three more bird flu outbreaks in the municipality: two in Paialvo and one in Madalena e Beselga, on a turkey farm and two laying-hen farms, with about 300,000 birds affected. Anyone keeping birds within the restriction zones, up to 10 km around each outbreak, must tighten biosecurity and faces movement limits. Live-bird fairs can only go ahead outside the zones.",
+    "pt": "A DGAV confirmou mais três focos de gripe aviária no concelho: dois em Paialvo e um na Madalena e Beselga, numa exploração de perus e em duas de galinhas poedeiras, com cerca de 300 mil aves afetadas. Quem tem aves nas zonas de restrição, até 10 km de cada foco, tem de reforçar a biossegurança e fica sujeito a limites de movimentação. As feiras de aves vivas só podem realizar-se fora destas zonas.",
+    "es": "La DGAV ha confirmado tres focos más de gripe aviar en el municipio: dos en Paialvo y uno en Madalena e Beselga, en una granja de pavos y dos de gallinas ponedoras, con unas 300.000 aves afectadas. Quien tenga aves en las zonas de restricción, hasta 10 km de cada foco, debe reforzar la bioseguridad y tiene limitado el movimiento. Las ferias de aves vivas solo pueden celebrarse fuera de esas zonas."
    }
   },
   {
    "cat": "freguesias",
    "src": "Rádio Hertz",
-   "url": "https://radiohertz.pt/tomar-orcamento-de-estado-para-2027-sao-joao-batista-e-santa-maria-dos-olivais-ira-receber-cerca-de-344-mil-euros-carregueiros-sera-a-freguesia-do-concelho-com-valor-mais-baixo-de-transferencia/",
+   "url": "https://radiohertz.pt/tomar-festa-dos-tabuleiros-freguesia-de-sao-joao-batista-e-santa-maria-dos-olivais-abre-mais-56-vagas-para-participantes-que-irao-transportar-tabuleiros-feitos-pela-junta/",
    "head": {
-    "en": "2027 budget: almost €1.6m for Tomar's parishes",
-    "pt": "Orçamento 2027: quase 1,6 milhões para as freguesias",
-    "es": "Presupuesto 2027: casi 1,6 millones para las freguesias"
+    "en": "Tabuleiros: 56 more places to carry a tray, sign-up 10 Dec",
+    "pt": "Tabuleiros: mais 56 vagas para levar tabuleiro, a 10 de dezembro",
+    "es": "Tabuleiros: 56 plazas más para llevar bandeja, el 10 de diciembre"
    },
    "body": {
-    "en": "About €160,000 more than this year. The city parish gets the most (about €344,000), Carregueiros the least (about €81,000).",
-    "pt": "Cerca de 160 mil euros a mais do que este ano. A freguesia da cidade recebe mais (cerca de 344 mil), Carregueiros menos (cerca de 81 mil).",
-    "es": "Unos 160.000 euros más que este año. La freguesia de la ciudad recibe más (unos 344.000), Carregueiros menos (unos 81.000)."
+    "en": "On Thursday 10 December the town parish (São João Batista e Santa Maria dos Olivais) opens a third round for 56 people to carry trays made by the Junta. Sign-up is online only, on its Balcão Virtual, by age: 18–29 from 09:00 (24 places), 30–44 from 12:00 (20), 45–59 from 15:00 (8) and 60+ from 18:00 (4). Create and validate your account beforehand, and keep 10 and 11 July 2027 free for the parades.",
+    "pt": "Na quinta, 10 de dezembro, a União de Freguesias de São João Batista e Santa Maria dos Olivais abre uma terceira fase para 56 pessoas levarem tabuleiros feitos pela Junta. A inscrição é só online, no Balcão Virtual, por idades: 18–29 a partir das 9h (24 vagas), 30–44 às 12h (20), 45–59 às 15h (8) e 60 ou mais às 18h (4). Criem e validem a conta antes, e reservem 10 e 11 de julho de 2027 para os cortejos.",
+    "es": "El jueves 10 de diciembre la junta de la ciudad (São João Batista e Santa Maria dos Olivais) abre una tercera fase para 56 personas que llevarán bandejas hechas por la Junta. La inscripción es solo en línea, en su Balcão Virtual, por edades: 18–29 desde las 9:00 (24 plazas), 30–44 a las 12:00 (20), 45–59 a las 15:00 (8) y 60 o más a las 18:00 (4). Cread y validad la cuenta antes, y reservad el 10 y 11 de julio de 2027 para los desfiles."
    }
   },
   {
-   "cat": "community",
-   "src": "Jornal Cidade de Tomar",
-   "url": "https://www.cidadetomar.pt/2026/11/24/destaque/pedreira-vive-dia-historico-com-inauguracao-de-habitacoes-colaborativas-raizes-do-nabao-ampliacao-do-lar-e-homenagem-a-jose-henriques-mendes/",
+   "cat": "camara",
+   "src": "Rádio Hertz",
+   "url": "https://radiohertz.pt/tomar-camara-aprova-orcamento-para-2027-ano-em-que-ira-comecar-a-reabilitacao-da-en110-carvalhos-de-figueiredo-da-ponte-da-marianaia-do-caminho-municipal-1119-e-da-biblioteca-entre-outras-p/",
    "head": {
-    "en": "Pedreira opens shared homes for 16 residents",
-    "pt": "Pedreira inaugura habitações colaborativas para 16 pessoas",
-    "es": "Pedreira inaugura viviendas colaborativas para 16 personas"
+    "en": "€59.8m budget for 2027 passes on the mayor's casting vote",
+    "pt": "Orçamento de 59,8 milhões para 2027 passa com voto de qualidade",
+    "es": "Presupuesto de 59,8 millones para 2027, con voto de calidad"
    },
    "body": {
-    "en": "The Pedreira society opened four collaborative flats and grew its care home from 50 to 61 places.",
-    "pt": "A Sociedade Recreativa e Musical da Pedreira abriu quatro apartamentos colaborativos e alargou o lar de 50 para 61 lugares.",
-    "es": "La sociedad de Pedreira abrió cuatro pisos colaborativos y amplió su residencia de 50 a 61 plazas."
+    "en": "The Câmara approved a €59.8 million budget for 2027, down from €65.9 million this year as PRR funding ends. It passed on the casting vote of mayor Tiago Carrão (AD); the PS voted against, and its councillor Hugo Cristóvão said the best parts still carry the previous team's mark. Planned works include the EN110 in Carvalhos de Figueiredo, the Marianaia bridge and the library; the Assembleia Municipal has the final say.",
+    "pt": "A Câmara aprovou um orçamento de 59,8 milhões de euros para 2027, abaixo dos 65,9 milhões deste ano, com o fim do PRR. Passou com o voto de qualidade do presidente Tiago Carrão (AD); o PS votou contra e o vereador Hugo Cristóvão disse que o melhor do documento ainda tem a marca do executivo anterior. Entre as obras estão a EN110 em Carvalhos de Figueiredo, a ponte da Marianaia e a biblioteca; a palavra final é da Assembleia Municipal.",
+    "es": "La Câmara aprobó un presupuesto de 59,8 millones de euros para 2027, por debajo de los 65,9 millones de este año, con el fin del PRR. Salió adelante con el voto de calidad del alcalde Tiago Carrão (AD); el PS votó en contra y su concejal Hugo Cristóvão dijo que lo mejor aún lleva la marca del equipo anterior. Entre las obras están la EN110 en Carvalhos de Figueiredo, el puente de Marianaia y la biblioteca; la última palabra es de la Assembleia Municipal."
+   }
+  },
+  {
+   "cat": "camara",
+   "src": "Rádio Hertz",
+   "url": "https://radiohertz.pt/tomar-impostos-nao-irao-aumentar-em-2027-mas-continua-a-haver-desacordo-em-relacao-a-taxa-de-irs/",
+   "head": {
+    "en": "Local taxes stay the same in 2027: IMI, IRS and derrama",
+    "pt": "Impostos municipais mantêm-se em 2027: IMI, IRS e derrama",
+    "es": "Los impuestos municipales no suben en 2027: IMI, IRS y derrama"
+   },
+   "body": {
+    "en": "No municipal tax goes up in 2027. IMI stays at 0.34%, with yearly discounts of €30, €70 or €140 for households with one, two or three or more dependants, and the derrama stays at 1.5%, with firms turning over up to €150,000 exempt. The town keeps its 5% share of IRS: the PS voted against that rate, while mayor Tiago Carrão said about 40% of residents don't pay IRS.",
+    "pt": "Nenhum imposto municipal sobe em 2027. O IMI fica nos 0,34%, com descontos anuais de 30, 70 ou 140 euros para famílias com um, dois ou três ou mais dependentes, e a derrama mantém-se em 1,5%, com isenção para empresas que faturem até 150 mil euros. A Câmara mantém a participação de 5% no IRS: o PS votou contra essa taxa, e o presidente Tiago Carrão lembrou que cerca de 40% da população está isenta de IRS.",
+    "es": "Ningún impuesto municipal sube en 2027. El IMI sigue en el 0,34%, con descuentos anuales de 30, 70 o 140 euros para familias con uno, dos o tres o más hijos a cargo, y la derrama sigue en el 1,5%, con exención para empresas que facturen hasta 150.000 euros. La Câmara mantiene su 5% del IRS: el PS votó en contra de ese tipo, y el alcalde Tiago Carrão recordó que cerca del 40% de la población está exenta del IRS."
    }
   },
   {
    "cat": "culture",
-   "src": "Jornal Cidade de Tomar",
-   "url": "https://www.cidadetomar.pt/2026/11/25/destaque/isabel-ruth-recebe-medalha-municipal-de-merito-grau-ouro-e-da-nome-ao-atrio-do-cine-teatro-paraiso/",
+   "src": "Rádio Hertz",
+   "url": "https://radiohertz.pt/tomar-festa-dos-tabuleiros-podera-ser-considerada-patrimonio-imaterial-da-humanidade-em-2028/",
    "head": {
-    "en": "Isabel Ruth gets Tomar's gold medal and a foyer",
-    "pt": "Isabel Ruth recebe medalha de ouro e dá nome ao átrio",
-    "es": "Isabel Ruth recibe la medalla de oro y da nombre al vestíbulo"
+    "en": "Tabuleiros' UNESCO bid now aims for 2028",
+    "pt": "Candidatura dos Tabuleiros à UNESCO aponta agora a 2028",
+    "es": "La candidatura de los Tabuleiros a la UNESCO apunta a 2028"
    },
    "body": {
-    "en": "The Tomar-born actress was honoured at the Planos opening, and the Cine-Teatro Paraíso foyer now bears her name.",
-    "pt": "A atriz tomarense foi homenageada na abertura do Planos, e o átrio do Cine-Teatro Paraíso passa a ter o seu nome.",
-    "es": "La actriz nacida en Tomar fue homenajeada en la apertura del Planos, y el vestíbulo del Cine-Teatro Paraíso lleva ya su nombre."
+    "en": "Mayor Tiago Carrão says the Festa dos Tabuleiros could become UNESCO Intangible Cultural Heritage in 2028, a year later than hoped, as Portugal is expected to put another candidacy forward first. He called the process slow, with bureaucratic steps still to go. The Câmara also approved €35,150 for the Comissão Central, tied to an exhibition at the Convento de São Francisco.",
+    "pt": "O presidente Tiago Carrão diz que a Festa dos Tabuleiros poderá ser Património Imaterial da Humanidade em 2028, um ano mais tarde do que se esperava, porque Portugal deverá avançar primeiro com outra candidatura. Descreveu o processo como lento, com passos burocráticos ainda por cumprir. A Câmara aprovou também 35 150 euros para a Comissão Central, ligados a uma exposição no Convento de São Francisco.",
+    "es": "El alcalde Tiago Carrão dice que la Festa dos Tabuleiros podría ser Patrimonio Inmaterial de la Humanidad en 2028, un año más tarde de lo esperado, porque Portugal presentará antes otra candidatura. Describió el proceso como lento, con trámites burocráticos aún pendientes. La Câmara aprobó además 35.150 euros para la Comissão Central, ligados a una exposición en el Convento de São Francisco."
    }
   },
   {
-   "cat": "sport",
-   "src": "mediotejo.net",
-   "url": "https://mediotejo.net/bombeiro-de-tomar-conquista-terceiro-titulo-mundial-de-desencarceramento/",
+   "cat": "business",
+   "src": "Cidade de Tomar",
+   "url": "https://www.cidadetomar.pt/2026/12/03/empresas-negocios/cinco-empresas-de-tomar-distinguidas-com-o-estatuto-pme-excelencia-2025/",
    "head": {
-    "en": "Tomar firefighter wins a third world rescue title",
-    "pt": "Bombeiro de Tomar conquista terceiro título mundial",
-    "es": "Bombero de Tomar gana su tercer título mundial"
+    "en": "Five Tomar firms earn PME Excelência 2025",
+    "pt": "Cinco empresas de Tomar com estatuto PME Excelência 2025",
+    "es": "Cinco empresas de Tomar, PME Excelência 2025"
    },
    "body": {
-    "en": "Diogo Lourenço, second commander of Tomar's firefighters, won the extrication title at the World Rescue Challenge in Rio.",
-    "pt": "Diogo Lourenço, 2.º comandante dos Bombeiros Municipais, venceu o desencarceramento no World Rescue Challenge, no Rio.",
-    "es": "Diogo Lourenço, segundo comandante de los bomberos de Tomar, ganó la excarcelación en el World Rescue Challenge de Río."
+    "en": "IAPMEI has given PME Excelência 2025 status to five Tomar companies: Camião Antunes, HIP Partes, JFMAR Pharma, Ninho do Falcão and Templar Aço. The status rewards business performance and competitiveness, and the Câmara passed a vote of recognition for all five on 30 November.",
+    "pt": "O IAPMEI atribuiu o estatuto PME Excelência 2025 a cinco empresas de Tomar: Camião Antunes, HIP Partes, JFMAR Pharma, Ninho do Falcão e Templar Aço. O estatuto distingue o desempenho e a competitividade, e a Câmara aprovou a 30 de novembro um voto de reconhecimento às cinco.",
+    "es": "El IAPMEI ha concedido el estatus PME Excelência 2025 a cinco empresas de Tomar: Camião Antunes, HIP Partes, JFMAR Pharma, Ninho do Falcão y Templar Aço. El estatus premia el rendimiento y la competitividad, y la Câmara aprobó el 30 de noviembre un voto de reconocimiento a las cinco."
    }
   },
   {
    "cat": "sport",
    "src": "Rádio Hertz",
-   "url": "https://radiohertz.pt/natacao-tomarense-hugo-ribeiro-gualdim-pais-esta-nomeado-para-nadador-do-ano/",
+   "url": "https://radiohertz.pt/basquetebol-sub-14-do-basket-club-de-tomar-vencem-os-nove-jogos-da-primeira-fase-e-apontam-ao-titulo-distrital/",
    "head": {
-    "en": "Hugo Ribeiro up for open-water Swimmer of the Year",
-    "pt": "Hugo Ribeiro nomeado para Nadador do Ano",
-    "es": "Hugo Ribeiro, nominado a Nadador del Año"
+    "en": "Basket Club de Tomar under-14s win all nine",
+    "pt": "Sub-14 do Basket Club de Tomar ganham os nove jogos",
+    "es": "Los sub-14 del Basket Club de Tomar ganan los nueve"
    },
    "body": {
-    "en": "The Gualdim Pais swimmer is nominated at the WOWSA Awards 2026, the open-water swimming association's prizes.",
-    "pt": "O nadador da Gualdim Pais está nomeado nos WOWSA Awards 2026, os prémios da associação mundial de águas abertas.",
-    "es": "El nadador del Gualdim Pais está nominado en los WOWSA Awards 2026, los premios de la asociación mundial de aguas abiertas."
+    "en": "Basket Club de Tomar's under-14 boys won all nine of their games in the first phase of the Santarém district championship. The squad of 15 now moves into a tougher phase, with the district title in their sights.",
+    "pt": "Os sub-14 masculinos do Basket Club de Tomar venceram os nove jogos da primeira fase do Campeonato Distrital de Santarém. O plantel de 15 atletas segue agora para uma fase mais exigente, de olhos no título distrital.",
+    "es": "Los sub-14 masculinos del Basket Club de Tomar ganaron sus nueve partidos de la primera fase del Campeonato Distrital de Santarém. La plantilla de 15 jugadores pasa ahora a una fase más exigente, con el título distrital en el punto de mira."
    }
   }
  ],
- "fact": {
-  "id": "cortes-1581",
-  "en": "In April 1581 the Portuguese Cortes met in Tomar and acclaimed Philip II of Spain as Filipe I of Portugal, beginning 60 years of Iberian Union.",
-  "pt": "Em abril de 1581 as Cortes reuniram em Tomar e aclamaram Filipe II de Espanha como Filipe I de Portugal, dando início a 60 anos de União Ibérica.",
-  "es": "En abril de 1581 las Cortes portuguesas se reunieron en Tomar y aclamaron a Felipe II de España como Felipe I de Portugal, iniciando 60 años de Unión Ibérica."
- },
  "coming": [
   {
    "when": {
-    "en": "Sun 6 Dec",
-    "pt": "Dom 6 dez",
-    "es": "Dom 6 dic"
+    "en": "Sun 13 Dec",
+    "pt": "Dom 13 dez",
+    "es": "Dom 13 dic"
    },
    "text": {
-    "en": "Arts, collectables and antiques fair at the Mercado Municipal from 10:00.",
-    "pt": "Feira de Artes, Colecionismo e Velharias no Mercado Municipal, a partir das 10h00.",
-    "es": "Feria de arte, coleccionismo y antigüedades en el Mercado Municipal, desde las 10:00."
+    "en": "Last day of Santa Cita's Aldeia Natal; «Ebenezer» at the Cine-Teatro, 11:00.",
+    "pt": "Último dia da Aldeia Natal em Santa Cita; «Ebenezer» no Cine-Teatro, às 11h.",
+    "es": "Último día de la Aldea de Navidad en Santa Cita; «Ebenezer» en el Cine-Teatro, a las 11:00."
    }
   },
   {
    "when": {
-    "en": "Mon 7 Dec",
-    "pt": "Seg 7 dez",
-    "es": "Lun 7 dic"
+    "en": "Thu 17 Dec",
+    "pt": "Qui 17 dez",
+    "es": "Jue 17 dic"
    },
    "text": {
-    "en": "Estação Natal open 16:00–23:00 on the eve of the holiday.",
-    "pt": "Estação Natal aberta das 16h00 às 23h00, na véspera do feriado.",
-    "es": "Estação Natal abierta de 16:00 a 23:00, víspera del festivo."
+    "en": "Lopes-Graça's 120th birthday; Christmas concert at the Igreja da Misericórdia, 19:15.",
+    "pt": "120 anos de Lopes-Graça; concerto de Natal na Igreja da Misericórdia, às 19h15.",
+    "es": "120 años de Lopes-Graça; concierto de Navidad en la Igreja da Misericórdia, a las 19:15."
    }
   },
   {
    "when": {
-    "en": "Tue 8 Dec",
-    "pt": "Ter 8 dez",
-    "es": "Mar 8 dic"
+    "en": "Thu 17 Dec",
+    "pt": "Qui 17 dez",
+    "es": "Jue 17 dic"
    },
    "text": {
-    "en": "Public holiday; Linhaceira's Festa do 8 de Dezembro (date still provisional).",
-    "pt": "Feriado; Festa do 8 de Dezembro na Linhaceira (ainda provisória).",
-    "es": "Festivo; Festa do 8 de Dezembro en Linhaceira (aún provisional)."
+    "en": "GNR Symphonic Band, «Nacionalismos», Cine-Teatro Paraíso, 21:00.",
+    "pt": "Banda Sinfónica da GNR, «Nacionalismos», Cine-Teatro Paraíso, às 21h.",
+    "es": "Banda Sinfónica de la GNR, «Nacionalismos», Cine-Teatro Paraíso, a las 21:00."
    }
   },
   {
    "when": {
-    "en": "Fri 11 – Sun 13 Dec",
-    "pt": "Sex 11 – Dom 13 dez",
-    "es": "Vie 11 – Dom 13 dic"
+    "en": "Sat 19 Dec",
+    "pt": "Sáb 19 dez",
+    "es": "Sáb 19 dic"
    },
    "text": {
-    "en": "Santa Cita's Aldeia Natal, 6th edition, on the Rua da Feira; free entry.",
-    "pt": "Aldeia Natal de Santa Cita, 6.ª edição, na Rua da Feira; entrada livre.",
-    "es": "Aldeia Natal de Santa Cita, 6.ª edición, en la Rua da Feira; entrada libre."
+    "en": "Orquestra Sinfónica de Tomar at the Cine-Teatro Paraíso.",
+    "pt": "Orquestra Sinfónica de Tomar no Cine-Teatro Paraíso.",
+    "es": "Orquestra Sinfónica de Tomar en el Cine-Teatro Paraíso."
    }
   },
   {
    "when": {
-    "en": "Sat 12 Dec",
-    "pt": "Sáb 12 dez",
-    "es": "Sáb 12 dic"
+    "en": "Sat 19 Dec",
+    "pt": "Sáb 19 dez",
+    "es": "Sáb 19 dic"
    },
    "text": {
-    "en": "Lopes-Graça at 120: Alexander Kuklin piano recital, 17:30, Biblioteca Municipal.",
-    "pt": "Lopes-Graça aos 120: recital de piano de Alexander Kuklin, 17h30, Biblioteca Municipal.",
-    "es": "Lopes-Graça a los 120: recital de piano de Alexander Kuklin, 17:30, Biblioteca Municipal."
+    "en": "Christmas morning at the Mercado Municipal from 10:00 (to be confirmed).",
+    "pt": "Manhã de Natal no Mercado Municipal, a partir das 10h (por confirmar).",
+    "es": "Mañana de Navidad en el Mercado Municipal, desde las 10:00 (por confirmar)."
    }
   }
  ],
- "cover": {
-  "lines": [
-   {
-    "label": {
-     "en": "Christmas",
-     "pt": "Natal",
-     "es": "Navidad"
-    },
-    "text": {
-     "en": "Longra's market, Estação hours and more",
-     "pt": "Mercado na Longra, horários da Estação",
-     "es": "Mercado en Longra, horarios de la Estação"
-    },
-    "href": "#natal"
-   },
-   {
-    "label": {
-     "en": "The big one",
-     "pt": "Em destaque",
-     "es": "El gran evento"
-    },
-    "text": {
-     "en": "Lights on Mon, Estação Natal opens Tue",
-     "pt": "Luzes na seg, Estação Natal abre na ter",
-     "es": "Luces el lun, la Estação Natal abre el mar"
-    },
-    "href": "#feature"
-   },
-   {
-    "label": {
-     "en": "Don't Miss",
-     "pt": "Não Perca",
-     "es": "No Te Pierdas"
-    },
-    "text": {
-     "en": "Templários Rally Classic, Sun 09:30",
-     "pt": "Templários Rally Classic, dom 9h30",
-     "es": "Templários Rally Classic, dom 9:30"
-    },
-    "href": "#dm-h"
-   },
-   {
-    "label": {
-     "en": "News",
-     "pt": "Notícias",
-     "es": "Noticias"
-    },
-    "text": {
-     "en": "Bird flu in Paialvo: what bird owners do",
-     "pt": "Gripe aviária em Paialvo: o que fazer",
-     "es": "Gripe aviar en Paialvo: qué hacer"
-    },
-    "href": "#nw-h"
-   }
-  ]
- },
  "whatsapp": {
-  "en": "This Week in Tomar (29 Nov–5 Dec): the Christmas lights go on, the Estação Natal opens and door 1 of the advent calendar opens on Tuesday. https://vamostomar.pt/weekly/?lang=en",
-  "pt": "Esta Semana em Tomar (29 nov–5 dez): acendem-se as luzes de Natal, abre a Estação Natal e, na terça, a porta 1 do Calendário do Advento. https://vamostomar.pt/weekly/",
-  "es": "Esta Semana en Tomar (29 nov–5 dic): se encienden las luces de Navidad, abre la Estação Natal y, el martes, la puerta 1 del Calendario de Adviento. https://vamostomar.pt/weekly/?lang=es"
+  "en": "This Week in Tomar (6–12 Dec): the Ermida da Conceição opens on Tuesday's holiday, a charity Christmas market on Saturday and Santa Cita's Aldeia Natal. https://vamostomar.pt/weekly/?lang=en",
+  "pt": "Esta Semana em Tomar (6–12 dez): a Ermida da Conceição abre no feriado de terça, Mercado de Natal Solidário no sábado e a Aldeia Natal de Santa Cita. https://vamostomar.pt/weekly/",
+  "es": "Esta Semana en Tomar (6–12 dic): la Ermida da Conceição abre en el festivo del martes, mercado solidario de Navidad el sábado y la Aldea de Navidad de Santa Cita. https://vamostomar.pt/weekly/?lang=es"
  },
  "instagram": {
   "spotlight": {
-   "caption": "Na terça, dia 1, abre a primeira porta do Calendário do Advento do Vamos Tomar. 🎄\n\nSão 24 portas, uma por dia até à véspera de Natal, e atrás de cada uma está um minijogo gratuito passado em Tomar.\n\nPerderam um dia? As portas anteriores continuam abertas, e cada jogo tem o seu marcador. A porta 24 fica guardada como surpresa para a véspera de Natal.\n\nSigam @vamostomarinsta para ver cada porta abrir. Mais no domingo às 8h, em «Esta Semana em Tomar» — link na bio.\n\n🎄 Natal em Tomar com @estacaonataltomar\n\n#vamostomar #natalemtomar #tomar #tomarportugal",
-   "en": "On Tuesday the 1st, the first door of the Vamos Tomar advent calendar opens. 🎄\n\nThere are 24 doors, one a day until Christmas Eve, and behind each one is a free mini-game set in Tomar.\n\nMissed a day? Earlier doors stay open, and every game has its own scoreboard. Door 24 is kept as a surprise for Christmas Eve.\n\nFollow @vamostomarinsta to see each door open. More on Sunday at 8am, in \"This Week in Tomar\" — link in bio.\n\n🎄 Christmas in Tomar with @estacaonataltomar",
+   "caption": "A Ermida de Nossa Senhora da Conceição abre as portas na terça, 8 de dezembro, feriado da Imaculada Conceição. ⛪\n\nComeçou a ser construída em 1541, com projeto de João de Castilho, para ser o panteão de D. João III. O rei acabou sepultado nos Jerónimos, em Lisboa.\n\nLá dentro, seis colunas de capitéis coríntios sustentam a abóbada. É monumento nacional desde 1910 e costuma estar fechada.\n\n📍 Na encosta que sobe para o castelo e o Convento de Cristo. Terça, das 10h00 às 12h30 e das 14h00 às 16h00.\n\nA história completa sai no domingo às 8h, em «Esta Semana em Tomar» — link na bio.\n\n🎄 E todo o Natal em Tomar está no nosso guia, em vamostomar.pt.\n\n#vamostomar #natalemtomar #tomar #patrimonio",
+   "en": "The Ermida de Nossa Senhora da Conceição opens its doors on Tuesday 8 December, the holiday of the Immaculate Conception. ⛪\n\nBuilding began in 1541, to a design by João de Castilho, as the burial place of King João III. The king ended up buried in the Jerónimos, in Lisbon.\n\nInside, six columns with Corinthian capitals hold up the vault. It has been a national monument since 1910 and is usually closed.\n\n📍 On the slope up to the castle and the Convento de Cristo. Tuesday, 10:00–12:30 and 14:00–16:00.\n\nThe full story comes out on Sunday at 8am, in \"This Week in Tomar\" — link in bio.\n\n🎄 And all of Christmas in Tomar is in our guide, at vamostomar.pt.",
    "alt": {
-    "pt": "24 portas, 24 minijogos gratuitos passados em Tomar — e a primeira abre já na terça, dia 1. 🎄",
-    "en": "24 doors, 24 free mini-games set in Tomar — and the first one opens this Tuesday, the 1st. 🎄"
+    "pt": "Pensada para túmulo de um rei e quase sempre fechada: a Ermida da Conceição abre na terça, dia 8. ⛪",
+    "en": "Built as a king's tomb and almost always locked: the Ermida da Conceição opens on Tuesday the 8th. ⛪"
    },
    "check": [
-    "No business spotlight again, per your standing rule (no paid partnerships yet): the advent calendar is the cover story.",
-    "No game link yet: points to @vamostomarinsta until you give me the game's address."
+    "No business spotlight again (standing rule): the Ermida is the cover story. Not tagged @conventodecristo, since O Templário doesn't say who runs Tuesday's opening; add it if you know it's them.",
+    "@estacaonataltomar left out: your Natal content calendar notes the account is down."
    ]
   },
   "edition": {
-   "caption": "🗞️ «Esta Semana em Tomar» n.º 10 já está no ar: de 29 de novembro a 5 de dezembro.\n\nNesta edição:\n🚪 Abre a porta 1 do Calendário do Advento do Vamos Tomar, na terça\n🎄 Luzes de Natal na segunda e Estação Natal na terça, com a @estacaonataltomar\n🏁 Templários Rally Classic no domingo, com partida na Várzea Grande\n🐔 Gripe aviária em Paialvo: os cuidados pedidos a quem tem aves\n\nE ainda o tempo, os eventos e uma curiosidade da semana. Leiam em vamostomar.pt (link na bio).\n\n#vamostomar #natalemtomar #tomar #tomarportugal",
-   "en": "🗞️ \"This Week in Tomar\" no. 10 is live: 29 November to 5 December.\n\nIn this edition:\n🚪 Door 1 of the Vamos Tomar advent calendar opens on Tuesday\n🎄 Christmas lights on Monday and the Estação Natal on Tuesday, with @estacaonataltomar\n🏁 Templários Rally Classic on Sunday, starting at the Várzea Grande\n🐔 Bird flu in Paialvo: the precautions asked of bird owners\n\nPlus the weather, the events and a fact of the week. Read it at vamostomar.pt (link in bio).",
+   "caption": "🗞️ «Esta Semana em Tomar» n.º 11 já está no ar: de 6 a 12 de dezembro.\n\nNesta edição:\n⛪ A Ermida da Conceição abre as portas no feriado de terça\n🎁 Mercado de Natal Solidário da @c21omnia no sábado, dia 12\n🎄 Aldeia Natal em Santa Cita e os horários da Estação Natal\n🐔 Gripe aviária: mais três focos confirmados no concelho\n\nE ainda o tempo, os eventos e uma curiosidade da semana. Leiam em vamostomar.pt (link na bio).\n\n#vamostomar #natalemtomar #tomar #tomarportugal",
+   "en": "🗞️ \"This Week in Tomar\" no. 11 is live: 6 to 12 December.\n\nIn this edition:\n⛪ The Ermida da Conceição opens its doors on Tuesday's holiday\n🎁 @c21omnia's charity Christmas market on Saturday the 12th\n🎄 Santa Cita's Aldeia Natal and the Estação Natal opening hours\n🐔 Bird flu: three more outbreaks confirmed in the municipality\n\nPlus the weather, the events and a fact of the week. Read it at vamostomar.pt (link in bio).",
    "check": [
-    "Templários Rally Classic / Motor Clube de Tomar left untagged: @ not confirmed."
+    "@c21omnia taken from the event's Instagram link in live.json.",
+    "Santa Cita's Aldeia Natal left untagged: @ not confirmed."
    ]
   }
  },
  "sourcesChecked": [
   {
    "src": "MET Norway",
-   "ok": false,
-   "items": 0
-  },
-  {
-   "src": "IPMA Santarém (fallback)",
    "ok": true,
-   "items": 4
+   "items": 7
   },
   {
    "src": "IPMA warnings (STM)",
@@ -750,50 +728,46 @@
    "items": 0
   },
   {
-   "src": "Rádio Hertz (local, 2 pages)",
+   "src": "Rádio Hertz (local)",
    "ok": true,
-   "items": 20
+   "items": 10
   },
   {
    "src": "Rádio Hertz (desporto)",
    "ok": true,
-   "items": 8
+   "items": 10
   },
   {
-   "src": "O Templário (2 pages)",
+   "src": "O Templário",
    "ok": true,
-   "items": 18
+   "items": 10
   },
   {
-   "src": "Cidade de Tomar (2 pages)",
+   "src": "Cidade de Tomar",
    "ok": true,
-   "items": 20
+   "items": 10
   },
   {
-   "src": "mediotejo.net (Tomar)",
-   "ok": true,
-   "items": 6
-  },
-  {
-   "src": "Cine-Teatro Paraíso",
-   "ok": true,
-   "items": 9
-  },
-  {
-   "src": "Natal em Tomar guide",
-   "ok": true,
-   "items": 12
-  },
-  {
-   "src": "cm-tomar.pt agenda",
+   "src": "mediotejo.net",
    "ok": false,
    "items": 0
   },
   {
-   "src": "live.json",
+   "src": "Christmas guide",
    "ok": true,
-   "items": 24
+   "items": 10
+  },
+  {
+   "src": "Cine-Teatro Paraíso",
+   "ok": true,
+   "items": 7
   }
  ],
- "confirmedAt": "2026-11-28T11:30:40.788Z"
+ "fact": {
+  "id": "pegoes",
+  "en": "The Pegões aqueduct, built between 1593 and 1614 to carry water to the Convento, has 180 arches and a channel about 6 km long.",
+  "pt": "O Aqueduto dos Pegões, construído entre 1593 e 1614 para levar água ao Convento, tem 180 arcos e uma conduta com cerca de 6 km.",
+  "es": "El acueducto de los Pegões, construido entre 1593 y 1614 para llevar agua al Convento, tiene 180 arcos y un canal de unos 6 km."
+ },
+ "confirmedAt": "2026-12-05T21:43:08.113Z"
 }
