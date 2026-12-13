@@ -688,6 +688,9 @@ function render(){
     if(spUrl) btns.push(el("a",{class:"btn b1",href:spUrl,text:sp.cta?tr(sp.cta):tr(T.bOpen)}));
     if(safeUrl(L.maps)) btns.push(el("a",{class:"btn b2",href:L.maps,rel:"noopener",text:tr(T.bMaps)}));
     if(safeUrl(L.website)) btns.push(el("a",{class:"btn b3",href:L.website,rel:"noopener",text:tr(T.bWeb)}));
+    /* 12 Dec 2026 (Tommy): optional Instagram and Facebook buttons, e.g. to watch a highlight reel. */
+    if(safeUrl(L.instagram)) btns.push(el("a",{class:"btn b3",href:L.instagram,rel:"noopener",text:(sp.linkLabels&&sp.linkLabels.instagram)?tr(sp.linkLabels.instagram):"Instagram"}));
+    if(safeUrl(L.facebook)) btns.push(el("a",{class:"btn b3",href:L.facebook,rel:"noopener",text:(sp.linkLabels&&sp.linkLabels.facebook)?tr(sp.linkLabels.facebook):"Facebook"}));
     if(btns.length) fileKids.push(el("div",{class:"st-btns"},btns));
     /* Christmas (22 Nov 2026): an optional extra window under the story paragraphs,
        e.g. teasing the advent calendar before it opens. */
