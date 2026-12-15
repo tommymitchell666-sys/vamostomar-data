@@ -1,6 +1,6 @@
 {
- "rev": 92,
- "updated": "2026-12-15T01:53:04.783Z",
+ "rev": 93,
+ "updated": "2026-12-15T02:08:43.000Z",
  "events": [
   {
    "id": "ev-2026-10-17-paisagens-onde-fiquei",
@@ -78,15 +78,15 @@
    "place": "Rua João dos Santos Simões 56, Tomar",
    "place_pt": "Rua João dos Santos Simões 56, Tomar",
    "place_es": "Rua João dos Santos Simões 56, Tomar",
-   "url": "https://vamostomar.pt/natal-omnia/",
+   "url": "https://www.instagram.com/c21omnia/",
    "maps": "https://maps.app.goo.gl/eXwET4BrTDhmR45u7",
-   "price": "Free to play",
-   "price_pt": "Jogo gratuito",
-   "price_es": "Juego gratuito",
+   "price": "Free entry",
+   "price_pt": "Entrada livre",
+   "price_es": "Entrada libre",
    "photo": {
     "src": "data/images/mercado-de-natal-solidario-c21-omnia-poster-20261204e.webp"
    },
-   "dateEnd": "2026-12-20"
+   "time": "10:00"
   },
   {
    "id": "ev-2026-12-17-concerto-de-natal",
