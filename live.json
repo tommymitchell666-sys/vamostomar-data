@@ -1,6 +1,6 @@
 {
- "rev": 91,
- "updated": "2026-12-12T16:51:56.000Z",
+ "rev": 92,
+ "updated": "2026-12-15T01:53:04.783Z",
  "events": [
   {
    "id": "ev-2026-10-17-paisagens-onde-fiquei",
@@ -67,95 +67,6 @@
    "url": "https://www.cm-tomar.pt/comunicacao/agenda"
   },
   {
-   "id": "ev-2026-11-21-welcome-to-europe",
-   "date": "2026-11-21",
-   "time": "18:00",
-   "name": "Welcome to Europe, by Ricardo Correia",
-   "name_pt": "Welcome to Europe, de Ricardo Correia",
-   "name_es": "Welcome to Europe, de Ricardo Correia",
-   "blurb": "Theatre staged as a guided tour of a living museum, with rooms on memory, identity and politics that ask what being European means today. M/14, 70 min, €5; tickets soon at the Cine-Teatro Paraíso and bol.pt.",
-   "blurb_pt": "Teatro em forma de visita guiada a um museu vivo, com salas de memória, identidade e política que perguntam o que é, hoje, ser europeu. M/14, 70 min, 5 €; bilhetes brevemente no Cine-Teatro Paraíso e em bol.pt.",
-   "blurb_es": "Teatro planteado como una visita guiada a un museo vivo, con salas de memoria, identidad y política que preguntan qué significa hoy ser europeo. M/14, 70 min, 5 €; entradas pronto en el Cine-Teatro Paraíso y en bol.pt.",
-   "place": "Complexo Cultural da Levada",
-   "place_pt": "Complexo Cultural da Levada",
-   "place_es": "Complejo Cultural da Levada",
-   "venue": "levada-tomar",
-   "price": "€5",
-   "price_pt": "5 €",
-   "price_es": "5 €",
-   "url": "https://cineteatro.cm-tomar.pt/welcome-to-europe-de-ricardo-correia-",
-   "dateEnd": null
-  },
-  {
-   "date": "2026-11-21",
-   "dateEnd": null,
-   "name": "Hip hop, Rap & R&B night",
-   "blurb": "The first night at St Iria in central Portugal for a pure Hip hop, Rap and R&B classic tracks! If you love these genres you won't want to miss this night!! \n\nCome and dance the night away to your favourite hits from 80s-00s",
-   "place": "Santa Iria — Café Bistrot",
-   "name_pt": "Noite de hip hop, rap e R&B",
-   "name_es": "Noche de hip hop, rap y R&B",
-   "blurb_pt": "A primeira noite em Santa Iria, no centro de Portugal, com temas clássicos de hip-hop, rap e R&B puros! Se adora estes géneros, não vai querer perder esta noite!! Venha dançar a noite toda ao som dos seus êxitos favoritos dos anos 80 aos anos 2000.",
-   "blurb_es": "¡La primera noche en Santa Iria, en el centro de Portugal, dedicada a los clásicos del hip hop, el rap y el R&B! Si te gustan estos géneros, ¡no querrás perderte esta noche! Ven a bailar toda la noche con tus éxitos favoritos de los años 80 a los 2000.",
-   "place_pt": "Santa Iria — Café Bistrô",
-   "place_es": "Santa Iria — Bistró-cafetería",
-   "price": "Free entry",
-   "price_pt": "Entrada franca.",
-   "price_es": "Acceso libre",
-   "time": "21:30",
-   "venue": "santa-iria-cafe",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Santa+Iria+Cafe+Bistrot+Tomar",
-   "photo": {
-    "src": "data/images/hip-hop-rap-r-b-night-poster-20261117-vko6.webp"
-   },
-   "id": "ev-2026-11-21-hip-hop-rap-r-b-night"
-  },
-  {
-   "date": "2026-11-27",
-   "dateEnd": null,
-   "name": "Classic music moments!",
-   "blurb": "A night of pure music heaven with these two Djs going back 2 back with music from so many genres! An uplifting night of music heaven!",
-   "place": "Santa Iria — Café Bistrot",
-   "name_pt": "Momentos musicais clássicos!",
-   "name_es": "¡Momentos musicales clásicos!",
-   "blurb_pt": "Uma noite de puro paraíso musical com estes dois DJs a atuarem em sequência com música de tantos géneros! Uma noite edificante de paraíso musical!",
-   "blurb_es": "¡Una noche de puro paraíso musical con estos dos DJ pinchando uno tras otro música de muchísimos géneros! ¡Una noche edificante de paraíso musical!",
-   "place_pt": "Santa Iria — Café Bistrô",
-   "place_es": "Santa Iria — Bistró-cafetería",
-   "price": "Free entry",
-   "price_pt": "Entrada franca.",
-   "price_es": "Acceso libre",
-   "time": "21:00",
-   "venue": "santa-iria-cafe",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Santa+Iria+Cafe+Bistrot+Tomar",
-   "photo": {
-    "src": "data/images/classic-music-moments-poster-20261125-0ma5.webp"
-   },
-   "id": "ev-2026-11-27-classic-music-moments"
-  },
-  {
-   "date": "2026-11-29",
-   "dateEnd": null,
-   "name": "SOUND JOURNEY & MEDITATION",
-   "blurb": "✨️Sound Journey & Meditation✨️ \n\nDate: 29 November\nVenue: Innerbloom Studio, Tomar\nTime: 11:00 am - 12:30 pm\n\nBook your place via the link: https://forms.gle/MkBxmjsXHQfBArtYA or by emailing sofiapicao@gmail.com \n\nSoundscapes will be created with various therapeutic instruments such as Tibetan bowls, crystal bowls, percussion, voice, guitar, nature instruments and others, guiding you on a journey within yourself. The invitation is to close your eyes, lie down on the mat, relax and let yourself be carried away by the sound. It's an opportunity to experience sound profoundly and to feel its transformative power. Each experience is unique, just like your individuality and presence in each moment. It will be a space of presence, welcome and intention where everything you are is welcome. You don't need to know anything before you come. Wear comfortable clothes. If you have any questions, please don't hesitate to get in touch. See you soon!",
-   "place": "Innerbloom Studio — Yoga and Therapies",
-   "name_pt": "VIAGEM SONORA & MEDITAÇÃO",
-   "name_es": "VIAJE SONORO Y MEDITACIÓN",
-   "blurb_pt": "✨️Viagem Sonora & Meditação✨️ \n\nData: 29 de Novembro\nLocal: Innerbloom Studio, Tomar\nHorário: 11:00 - 12:30\n\nReserva o teu lugar através do link: https://forms.gle/MkBxmjsXHQfBArtYA ou para sofiapicao@gmail.com \n\nSerão criadas paisagens sonoras com diferentes instrumentos terapêuticos como taças tibetanas, taças de cristal, percussão, voz, guitarra, instrumentos da natureza e outros, guiando a uma jornada ao teu interior.\nO convite é fechares os olhos, deitares no tapete relaxares e deixares-te levar pelo som. \n\nÉ uma oportunidade para vivenciares o som de forma profunda e de poderes sentir o seu poder transformador. Cada experiência é única tal como a tua singularidade e presença a cada momento. \nSerá um espaço de presença, acolhimento, e intenção onde tudo aquilo que és é bem-vindo.\n\nNão é necessário saber nada antes de vir. \nTrazer roupa confortável.\nSe tiveres alguma dúvida, não hesites em contactar.\nAté breve!",
-   "blurb_es": "✨️Viaje sonoro y meditación✨️ \n\nFecha: 29 de noviembre\nLugar: Innerbloom Studio, Tomar\nHorario: 11:00 - 12:30\n\nReserva tu plaza a través del enlace: https://forms.gle/MkBxmjsXHQfBArtYA o escribiendo a sofiapicao@gmail.com \n\nSe crearán paisajes sonoros con diferentes instrumentos terapéuticos como cuencos tibetanos, cuencos de cristal, percusión, voz, guitarra, instrumentos de la naturaleza y otros, que te guiarán en un viaje hacia tu interior. La invitación es a cerrar los ojos, tumbarte en la esterilla, relajarte y dejarte llevar por el sonido. Es una oportunidad para experimentar el sonido de forma profunda y sentir su poder transformador. Cada experiencia es única, al igual que tu singularidad y tu presencia en cada momento. Será un espacio de presencia, acogida e intención donde todo lo que eres es bienvenido. No es necesario saber nada antes de venir. Trae ropa cómoda. Si tienes alguna duda, no dudes en ponerte en contacto con nosotros. ¡Hasta pronto!",
-   "place_pt": "Innerbloom Studio — yoga e terapias",
-   "place_es": "Innerbloom Studio — Yoga y terapias",
-   "price": "18-25",
-   "price_pt": "18-25",
-   "price_es": "18-25",
-   "time": "11:00",
-   "venue": "innerbloom",
-   "maps": "https://www.google.com/maps/search/?api=1&query=Innerbloom+Studio%2C+Rua+Lopo+Dias+de+Sousa+2%2C+Tomar",
-   "photo": {
-    "src": "data/images/sound-journey-meditation-poster-20261123-5bqv.webp"
-   },
-   "id": "ev-2026-11-29-sound-journey-meditation"
-  },
-  {
    "id": "ev-2026-12-12-festa-de-rua-de-natal-c21-omnia",
    "date": "2026-12-12",
    "name": "Charity Christmas Market, CENTURY 21 Omnia",
@@ -209,213 +120,6 @@
    "place_es": "Casa-Memória Lopes-Graça",
    "venue": "casa-memoria-lopes-graca",
    "url": "https://mediotejo.net/tomar-assinala-120-anos-do-nascimento-de-lopes-graca-com-concertos-e-exposicao/"
-  },
-  {
-   "id": "ev-2026-11-28-suite-rustica",
-   "date": "2026-11-28",
-   "dateEnd": null,
-   "name": "Commented listening: Lopes-Graça, Suite Rústica no. 1",
-   "name_pt": "Audição comentada: «Suite Rústica n.º 1», de Lopes-Graça",
-   "name_es": "Audición comentada: «Suite Rústica n.º 1», de Lopes-Graça",
-   "blurb": "António de Sousa guides a listening of Lopes-Graça’s Suite Rústica no. 1, part of the 120th-anniversary programme.",
-   "blurb_pt": "António de Sousa conduz uma audição comentada da «Suite Rústica n.º 1» de Lopes-Graça, no programa dos 120 anos.",
-   "blurb_es": "António de Sousa guía una audición comentada de la «Suite Rústica n.º 1» de Lopes-Graça, dentro del programa de los 120 años.",
-   "place": "Casa-Memória Lopes-Graça",
-   "place_pt": "Casa-Memória Lopes-Graça",
-   "place_es": "Casa-Memória Lopes-Graça",
-   "time": "11:30",
-   "venue": "casa-memoria-lopes-graca",
-   "url": "https://tomarnarede.pt/cultura/agenda-para-o-fim-de-semana-ha-muito-para-descobrir-em-tomar-e-na-regiao/"
-  },
-  {
-   "id": "ev-2026-11-28-templarios-rally-classic",
-   "date": "2026-11-28",
-   "dateEnd": "2026-11-29",
-   "name": "Templários Rally Classic",
-   "name_pt": "Templários Rally Classic",
-   "name_es": "Templários Rally Classic",
-   "blurb": "Classic and Legends rally cars from the 70s, 80s and 90s, run by the Motor Clube de Tomar, with 8 asphalt stages across Tomar, Vila Nova da Barquinha and Ferreira do Zêzere. Saturday: start 10:30 at the Largo da Várzea Grande; the night super special through the new part of town (Av. Norton de Matos, the Alameda and Bonjardim area) at 20:04 and 21:18, so expect road closures and parking limits. Sunday: start 09:30, the Brasões stage (via Porto Mendo) at 09:57 and 11:20, finish in Tomar at 11:40, prize-giving at 14:00 at the Convento de Cristo cafeteria. Watch only from the marked spectator areas. Live times: stm.pt/tomar26.",
-   "blurb_pt": "Carros de rali clássicos e lendas dos anos 70, 80 e 90, organizado pelo Motor Clube de Tomar, com 8 troços de asfalto em Tomar, Vila Nova da Barquinha e Ferreira do Zêzere. Sábado: partida às 10h30 no Largo da Várzea Grande; superespecial noturna na zona nova da cidade (Av. Norton de Matos, Alameda e zona do Bonjardim) às 20h04 e às 21h18, com ruas fechadas e restrições ao estacionamento. Domingo: partida às 9h30, troço de Brasões (acesso por Porto Mendo) às 9h57 e às 11h20, chegada a Tomar às 11h40 e entrega de prémios às 14h00 na cafetaria do Convento de Cristo. Assiste só nas zonas de público. Tempos em direto: stm.pt/tomar26.",
-   "blurb_es": "Coches de rally clásicos y leyendas de los años 70, 80 y 90, organizado por el Motor Clube de Tomar, con 8 tramos de asfalto en Tomar, Vila Nova da Barquinha y Ferreira do Zêzere. Sábado: salida a las 10:30 en el Largo da Várzea Grande; superespecial nocturna por la zona nueva de la ciudad (Av. Norton de Matos, la Alameda y la zona de Bonjardim) a las 20:04 y a las 21:18, con calles cortadas y restricciones de aparcamiento. Domingo: salida a las 9:30, tramo de Brasões (acceso por Porto Mendo) a las 9:57 y a las 11:20, llegada a Tomar a las 11:40 y entrega de premios a las 14:00 en la cafetería del Convento de Cristo. Mira solo desde las zonas de público. Tiempos en directo: stm.pt/tomar26.",
-   "place": "Largo da Várzea Grande and stages around Tomar",
-   "place_pt": "Largo da Várzea Grande e troços à volta de Tomar",
-   "place_es": "Largo da Várzea Grande y tramos alrededor de Tomar",
-   "time": "10:30",
-   "url": "https://tomarnarede.pt/destaque/templarios-rally-classic-leva-a-emocao-dos-ralis-a-tres-concelhos-da-regiao-nos-dias-28-e-29/",
-   "photo": {
-    "src": "data/images/templarios-rally-classic-poster-20261128.webp"
-   }
-  },
-  {
-   "id": "ev-2026-11-28-filarmonias-nabantina",
-   "date": "2026-11-28",
-   "dateEnd": "2026-11-29",
-   "name": "Projeto Filarmonias: Banda Nabantina",
-   "name_pt": "Projeto Filarmonias: Banda Nabantina",
-   "name_es": "Projeto Filarmonias: Banda Nabantina",
-   "blurb": "The Banda Nabantina (SBRM Nabantina) takes its music to the parishes: Saturday 28 at 16:00 in Paialvo and at 21:00 at the Associação RC de Além da Ribeira; Sunday 29 at 16:00 at the Lar de S. Mateus, Junceira.",
-   "blurb_pt": "A Banda Nabantina (SBRM Nabantina) leva a música às freguesias: sábado 28 às 16h00 em Paialvo e às 21h00 na Associação RC de Além da Ribeira; domingo 29 às 16h00 no Lar de S. Mateus, Junceira.",
-   "blurb_es": "La Banda Nabantina (SBRM Nabantina) lleva su música a las parroquias: sábado 28 a las 16:00 en Paialvo y a las 21:00 en la Associação RC de Além da Ribeira; domingo 29 a las 16:00 en el Lar de S. Mateus, Junceira.",
-   "place": "Paialvo, Além da Ribeira and Junceira",
-   "place_pt": "Paialvo, Além da Ribeira e Junceira",
-   "place_es": "Paialvo, Além da Ribeira y Junceira",
-   "time": "16:00",
-   "url": "https://tomarnarede.pt/cultura/agenda-para-o-fim-de-semana-ha-muito-para-descobrir-em-tomar-e-na-regiao/",
-   "price": "Free",
-   "price_pt": "Entrada livre",
-   "price_es": "Gratis"
-  },
-  {
-   "id": "ev-2026-11-28-noite-de-fados-carvalhos",
-   "date": "2026-11-28",
-   "dateEnd": null,
-   "name": "41st Noite de Fados",
-   "name_pt": "41.ª Noite de Fados",
-   "name_es": "41.ª Noche de Fados",
-   "blurb": "A night of fado in the village, the 41st edition, run by the ACR Carvalhos de Figueiredo.",
-   "blurb_pt": "Uma noite de fado na aldeia, a 41.ª edição, organizada pela ACR Carvalhos de Figueiredo.",
-   "blurb_es": "Una noche de fado en la aldea, la 41.ª edición, organizada por la ACR Carvalhos de Figueiredo.",
-   "place": "Carvalhos de Figueiredo",
-   "place_pt": "Carvalhos de Figueiredo",
-   "place_es": "Carvalhos de Figueiredo",
-   "time": "20:00",
-   "url": "https://tomarnarede.pt/cultura/agenda-para-o-fim-de-semana-ha-muito-para-descobrir-em-tomar-e-na-regiao/"
-  },
-  {
-   "id": "ev-2026-11-28-mercadinho-natal-junceira",
-   "date": "2026-11-28",
-   "dateEnd": "2026-11-29",
-   "name": "Christmas market in Junceira",
-   "name_pt": "Mercadinho de Natal da Junceira",
-   "name_es": "Mercadillo de Navidad de Junceira",
-   "blurb": "A small village Christmas market at the Junceira association, Saturday and Sunday 14:00–18:30.",
-   "blurb_pt": "Um mercadinho de Natal na associação da Junceira, sábado e domingo das 14h00 às 18h30.",
-   "blurb_es": "Un pequeño mercadillo de Navidad en la asociación de Junceira, sábado y domingo de 14:00 a 18:30.",
-   "place": "Associação da Junceira",
-   "place_pt": "Associação da Junceira",
-   "place_es": "Associação da Junceira",
-   "time": "14:00",
-   "url": "https://tomarnarede.pt/cultura/agenda-para-o-fim-de-semana-ha-muito-para-descobrir-em-tomar-e-na-regiao/",
-   "price": "Free",
-   "price_pt": "Entrada livre",
-   "price_es": "Gratis"
-  },
-  {
-   "id": "ev-2026-11-29-caminhada-natal-vale-do-calvo",
-   "date": "2026-11-29",
-   "dateEnd": null,
-   "name": "Christmas walk in Vale do Calvo",
-   "name_pt": "Caminhada de Natal em Vale do Calvo",
-   "name_es": "Caminata de Navidad en Vale do Calvo",
-   "blurb": "A Christmas walk run by the parents association of the Vale do Calvo school (Beselga).",
-   "blurb_pt": "Caminhada de Natal organizada pela Associação de Pais da EB1/JI de Vale do Calvo (Beselga).",
-   "blurb_es": "Caminata de Navidad organizada por la asociación de padres de la escuela de Vale do Calvo (Beselga).",
-   "place": "Vale do Calvo, Beselga",
-   "place_pt": "Vale do Calvo, Beselga",
-   "place_es": "Vale do Calvo, Beselga",
-   "time": "10:00",
-   "url": "https://tomarnarede.pt/cultura/agenda-para-o-fim-de-semana-ha-muito-para-descobrir-em-tomar-e-na-regiao/"
-  },
-  {
-   "id": "ev-2026-11-29-natal-na-longra",
-   "date": "2026-11-29",
-   "dateEnd": null,
-   "name": "Natal na Longra: 5th Christmas market",
-   "name_pt": "Natal na Longra: 5.º Mercado de Natal",
-   "name_es": "Natal na Longra: 5.º Mercado de Navidad",
-   "blurb": "The village Christmas market in Longra (Beselga), run by the Projeto Aldeia Viva.",
-   "blurb_pt": "O mercado de Natal da aldeia da Longra (Beselga), organizado pelo Projeto Aldeia Viva.",
-   "blurb_es": "El mercado de Navidad de la aldea de Longra (Beselga), organizado por el Projeto Aldeia Viva.",
-   "place": "Longra, Beselga",
-   "place_pt": "Longra, Beselga",
-   "place_es": "Longra, Beselga",
-   "time": "11:00",
-   "url": "https://tomarnarede.pt/cultura/agenda-para-o-fim-de-semana-ha-muito-para-descobrir-em-tomar-e-na-regiao/",
-   "price": "Free",
-   "price_pt": "Entrada livre",
-   "price_es": "Gratis"
-  },
-  {
-   "id": "ev-2026-11-29-caminhada-novembro-azul",
-   "date": "2026-11-29",
-   "dateEnd": null,
-   "name": "Novembro Azul charity walk",
-   "name_pt": "IV Caminhada Solidária Novembro Azul",
-   "name_es": "IV Caminata Solidaria Novembro Azul",
-   "blurb": "The 4th charity walk for Novembro Azul (men's health month), starting and finishing at the polytechnic campus. Time on the organisers' poster.",
-   "blurb_pt": "A 4.ª caminhada solidária do Novembro Azul (mês da saúde masculina), com partida e chegada no campus do politécnico. Hora no cartaz da organização.",
-   "blurb_es": "La 4.ª caminata solidaria del Novembro Azul (mes de la salud masculina), con salida y llegada en el campus del politécnico. Hora en el cartel de la organización.",
-   "place": "Politécnico de Tomar campus",
-   "place_pt": "Campus do Politécnico de Tomar",
-   "place_es": "Campus del Politécnico de Tomar",
-   "url": "https://tomarnarede.pt/cultura/agenda-para-o-fim-de-semana-ha-muito-para-descobrir-em-tomar-e-na-regiao/"
-  },
-  {
-   "id": "ev-2026-11-29-cinema-naza",
-   "date": "2026-11-29",
-   "dateEnd": null,
-   "name": "Cinema: Naza",
-   "name_pt": "Cinema: Naza",
-   "name_es": "Cine: Naza",
-   "blurb": "Film screening at the town theatre.",
-   "blurb_pt": "Sessão de cinema no Cine-Teatro.",
-   "blurb_es": "Sesión de cine en el Cine-Teatro.",
-   "place": "Cine-Teatro Paraíso",
-   "place_pt": "Cine-Teatro Paraíso",
-   "place_es": "Cine-Teatro Paraíso",
-   "time": "16:00",
-   "venue": "cineteatro-paraiso",
-   "url": "https://cineteatro.cm-tomar.pt/"
-  },
-  {
-   "id": "ev-2026-11-29-piano-quatro-maos",
-   "date": "2026-11-29",
-   "dateEnd": null,
-   "name": "Piano four hands",
-   "name_pt": "Concerto de piano a quatro mãos",
-   "name_es": "Concierto de piano a cuatro manos",
-   "blurb": "A piano four-hands concert in memory of Ambassador António Pinto da França, organised by Artonus.",
-   "blurb_pt": "Concerto de piano a quatro mãos em memória do Embaixador António Pinto da França, organizado pela Artonus.",
-   "blurb_es": "Concierto de piano a cuatro manos en memoria del embajador António Pinto da França, organizado por Artonus.",
-   "place": "Biblioteca Municipal",
-   "place_pt": "Biblioteca Municipal",
-   "place_es": "Biblioteca Municipal",
-   "time": "17:00",
-   "venue": "biblioteca-municipal",
-   "url": "https://tomarnarede.pt/cultura/agenda-para-o-fim-de-semana-ha-muito-para-descobrir-em-tomar-e-na-regiao/"
-  },
-  {
-   "id": "ev-2026-11-29-hoquei-sp-tomar-sporting",
-   "date": "2026-11-29",
-   "dateEnd": null,
-   "name": "Roller hockey: Sporting de Tomar v Sporting CP",
-   "name_pt": "Hóquei em patins: Sporting de Tomar – Sporting CP",
-   "name_es": "Hockey sobre patines: Sporting de Tomar – Sporting CP",
-   "blurb": "Sporting de Tomar host Sporting CP at home.",
-   "blurb_pt": "O Sporting de Tomar recebe o Sporting CP.",
-   "blurb_es": "El Sporting de Tomar recibe al Sporting CP.",
-   "place": "Pavilhão Municipal",
-   "place_pt": "Pavilhão Municipal",
-   "place_es": "Pavilhão Municipal",
-   "time": "18:00",
-   "url": "https://tomarnarede.pt/cultura/agenda-para-o-fim-de-semana-ha-muito-para-descobrir-em-tomar-e-na-regiao/"
-  },
-  {
-   "id": "ev-2026-11-30-cinema-la-bola-negra",
-   "date": "2026-11-30",
-   "dateEnd": null,
-   "name": "Cinema: La Bola Negra",
-   "name_pt": "Cinema: La Bola Negra",
-   "name_es": "Cine: La Bola Negra",
-   "blurb": "Film screening at the town theatre.",
-   "blurb_pt": "Sessão de cinema no Cine-Teatro.",
-   "blurb_es": "Sesión de cine en el Cine-Teatro.",
-   "place": "Cine-Teatro Paraíso",
-   "place_pt": "Cine-Teatro Paraíso",
-   "place_es": "Cine-Teatro Paraíso",
-   "time": "21:00",
-   "venue": "cineteatro-paraiso",
-   "url": "https://cineteatro.cm-tomar.pt/"
   },
   {
    "id": "ev-2026-12-01-caminho-de-cabras",
@@ -11222,6 +10926,59 @@
      "src": "data/images/westcoast-barbershop-20261204-7asz.webp"
     }
    ]
+  },
+  {
+   "category": "services",
+   "zone": "centro",
+   "name": "Indian Supermarket",
+   "blurb": "Where can you find us? We are located at Avenida Dom Nuno Álvares Pereira, No. 122, in Tomar, near the train station and the banks of the River Nabão. A convenient location for residents, visitors and tourists who want to discover our Indian and international products.",
+   "detail": "Av. Nuno Álvares Pereira 122 Tomar",
+   "name_pt": "Minimercado Indiano",
+   "blurb_pt": "Onde nos encontrar? Estamos localizados na Avenida Dom Nuno Álvares Pereira, n.º 122, em Tomar, perto da estação ferroviária e da zona ribeirinha do Rio Nabão. Uma localização conveniente para residentes, visitantes e turistas que desejam descobrir os nossos produtos indianos e internacionais.",
+   "detail_pt": "Av. Nuno Álvares Pereira, 122 Tomar",
+   "name_es": "Minimercado Indio",
+   "blurb_es": "¿Dónde estamos? Nos encontramos en la Avenida Dom Nuno Álvares Pereira, n.º 122, en Tomar, cerca de la estación de tren y de la zona ribereña del río Nabão. Una ubicación cómoda para residentes, visitantes y turistas que quieran descubrir nuestros productos indios e internacionales.",
+   "detail_es": "Av. Nuno Álvares Pereira, 122, Tomar",
+   "sub": [],
+   "tags": [
+    "english",
+    "supermarket"
+   ],
+   "phone": "+351920593361",
+   "links": {
+    "maps": "https://maps.app.goo.gl/QzDsosSA5fb45SqVA"
+   },
+   "hours": {
+    "0": [
+     9,
+     22
+    ],
+    "1": [
+     9,
+     22
+    ],
+    "2": [
+     9,
+     22
+    ],
+    "3": [
+     9,
+     22
+    ],
+    "4": [
+     9,
+     22
+    ],
+    "5": [
+     9,
+     22
+    ],
+    "6": [
+     9,
+     22
+    ]
+   },
+   "id": "indian-supermarket"
   }
  ],
  "patches": {
