@@ -933,7 +933,20 @@ function setLang(L){
 
 function fail(){ var a=document.getElementById("app"); a.innerHTML=""; a.appendChild(el("section",{class:"tile state",text:tr(T.failed)})); }
 function getJSON(u){ return fetch(u+(u.indexOf("?")<0?"?":"&")+"v="+Math.floor(Date.now()/60000),{cache:"no-cache"}).then(function(r){ if(!r.ok){ var er=new Error(r.status); er.status=r.status; throw er; } return r.json(); }); }
-function show(j){ DATA=j; render(); }
+/* SEO (19 Dec 2026): this viewer is reachable as /weekly/ and /weekly/?d=DATE, which Google
+   counted as duplicates. Each edition also has its own static page (/pt/semana/DATE/ etc., built
+   by the site), so point Google there; the draft preview is never indexed. */
+function setCanonical(j){
+  try{
+    var head=document.head, P={pt:"/pt/semana/",en:"/en/week/",es:"/es/semana/"};
+    if(params.get("draft")){ var m=document.createElement("meta"); m.name="robots"; m.content="noindex"; head.appendChild(m); return; }
+    var ok=j && !j.soon && /^\d{4}-\d{2}-\d{2}$/.test(j.date||"");
+    var l=document.querySelector('link[rel="canonical"]');
+    if(!l){ l=document.createElement("link"); l.rel="canonical"; head.appendChild(l); }
+    l.href="https://vamostomar.pt"+(P[lang]||P.pt)+(ok?j.date+"/":"");
+  }catch(e){}
+}
+function show(j){ DATA=j; setCanonical(j); render(); }
 /* A confirmed edition waits until its publishAt time (Sunday 08:00 Lisbon);
    until then the page keeps showing the previous one. */
 function showPrevious(before, pubAt){
