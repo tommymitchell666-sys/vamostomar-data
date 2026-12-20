@@ -956,6 +956,19 @@ function showPrevious(before, pubAt){
     return getJSON("archive/"+prev+".json").then(show);
   }).catch(function(){ show({soon:true,publishAt:pubAt}); });
 }
+/* Readers (20 Dec 2026): Cloudflare Web Analytics, the same cookieless beacon and token as the
+   rest of vamostomar.pt (CF_ANALYTICS_TOKEN in the site's index.html; change both together).
+   Every opening of /weekly/ counts as a page view of /weekly/ (query strings like ?d= aren't
+   recorded, so a past edition counts as /weekly/ too). Off for the draft preview, off on file://,
+   and only on vamostomar.pt itself, so the github.io copy and Tommy's draft checks don't count. */
+(function(){
+  try{
+    if(params.get("draft") || location.protocol==="file:" || !/(^|\.)vamostomar\.pt$/.test(location.hostname)) return;
+    var s=document.createElement("script"); s.defer=true; s.src="https://static.cloudflareinsights.com/beacon.min.js";
+    s.setAttribute("data-cf-beacon",JSON.stringify({token:"7e73f5ce3ee04abe8ec86cf672addd14"}));
+    document.head.appendChild(s);
+  }catch(e){}
+})();
 if(window.WEEKLY_INLINE){ show(window.WEEKLY_INLINE); }
 else if(params.get("draft")){ getJSON("draft.json").then(show).catch(fail); }
 else if(/^\d{4}-\d{2}-\d{2}$/.test(params.get("d")||"")){ getJSON("archive/"+params.get("d")+".json").then(show).catch(fail); }
