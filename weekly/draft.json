@@ -1,0 +1,741 @@
+{
+ "schema": 2,
+ "date": "2026-12-20",
+ "edition": 13,
+ "publishAt": "2026-12-20T08:00:00+00:00",
+ "generatedAt": "2026-12-20T09:40:37Z",
+ "theme": "christmas",
+ "range": {
+  "en": "20–26 December 2026",
+  "pt": "20–26 de dezembro de 2026",
+  "es": "20–26 de diciembre de 2026"
+ },
+ "weather": {
+  "source": "MET Norway",
+  "note": {
+   "en": "A few showers on Sunday and Tuesday, then dry from Wednesday, with sun on Christmas Day and a cold start on Saturday.",
+   "pt": "Alguns aguaceiros no domingo e na terça, depois tempo seco a partir de quarta, com sol no dia de Natal e uma manhã fria no sábado.",
+   "es": "Algunos chubascos el domingo y el martes, después tiempo seco desde el miércoles, con sol el día de Navidad y una mañana fría el sábado."
+  },
+  "days": [
+   {
+    "date": "2026-12-20",
+    "icon": "partly",
+    "max": 14,
+    "min": 8,
+    "rain": 2.8
+   },
+   {
+    "date": "2026-12-21",
+    "icon": "partly",
+    "max": 14,
+    "min": 8,
+    "rain": 0.2
+   },
+   {
+    "date": "2026-12-22",
+    "icon": "cloud",
+    "max": 15,
+    "min": 11,
+    "rain": 3.7
+   },
+   {
+    "date": "2026-12-23",
+    "icon": "sun",
+    "max": 15,
+    "min": 8,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-24",
+    "icon": "cloud",
+    "max": 15,
+    "min": 6,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-25",
+    "icon": "sun",
+    "max": 14,
+    "min": 5,
+    "rain": 0
+   },
+   {
+    "date": "2026-12-26",
+    "icon": "sun",
+    "max": 14,
+    "min": 3,
+    "rain": 0
+   }
+  ]
+ },
+ "cover": {
+  "lines": [
+   {
+    "label": {
+     "en": "Cover story",
+     "pt": "Capa",
+     "es": "Portada"
+    },
+    "text": {
+     "en": "Merry Christmas, Tomar: our first Christmas",
+     "pt": "Feliz Natal, Tomar: o nosso primeiro Natal",
+     "es": "Feliz Navidad, Tomar: nuestra primera Navidad"
+    },
+    "href": "#cover-story"
+   },
+   {
+    "label": {
+     "en": "The big one",
+     "pt": "Em destaque",
+     "es": "El gran tema"
+    },
+    "text": {
+     "en": "Lopes-Graça turns 120: concert Sun 16:00",
+     "pt": "Lopes-Graça faz 120 anos: concerto dom 16h",
+     "es": "Lopes-Graça cumple 120: concierto dom 16:00"
+    },
+    "href": "#feature"
+   },
+   {
+    "label": {
+     "en": "Christmas",
+     "pt": "Natal",
+     "es": "Navidad"
+    },
+    "text": {
+     "en": "Door 24 on Christmas Eve; games till 31 Dec",
+     "pt": "Porta 24 na consoada; jogos até 31 dez",
+     "es": "Puerta 24 en Nochebuena; juegos hasta 31 dic"
+    },
+    "href": "#natal"
+   },
+   {
+    "label": {
+     "en": "News",
+     "pt": "Notícias",
+     "es": "Noticias"
+    },
+    "text": {
+     "en": "Misericórdia closes its continuing care unit",
+     "pt": "Misericórdia fecha os cuidados continuados",
+     "es": "La Misericórdia cierra su unidad de cuidados"
+    },
+    "href": "#nw-h"
+   }
+  ]
+ },
+ "spotlight": {
+  "listing": "natal-em-tomar",
+  "name": {
+   "en": "Merry Christmas, Tomar",
+   "pt": "Feliz Natal, Tomar",
+   "es": "Feliz Navidad, Tomar"
+  },
+  "dek": {
+   "en": "It's Vamos Tomar's first Christmas, and we want to say thank you.",
+   "pt": "É o primeiro Natal do Vamos Tomar, e queremos dizer obrigado.",
+   "es": "Es la primera Navidad de Vamos Tomar, y queremos daros las gracias."
+  },
+  "title": {
+   "en": "Our first Christmas, and a big thank you",
+   "pt": "O nosso primeiro Natal, e um grande obrigado",
+   "es": "Nuestra primera Navidad, y un gran gracias"
+  },
+  "story": [
+   {
+    "en": "On Friday it's Christmas Day, and this is Vamos Tomar's very first Christmas. Thank you to everyone who has read us, played the games and shared us with friends, and for all the wonderful words you've sent along the way. Your support means more than we can say.",
+    "pt": "Na sexta-feira é dia de Natal, e este é o primeiro Natal do Vamos Tomar. Obrigado a todos os que nos leram, jogaram os jogos e nos partilharam com os amigos, e por todas as palavras tão simpáticas que nos foram enviando. O vosso apoio significa mais do que conseguimos dizer.",
+    "es": "El viernes es Navidad, y esta es la primera Navidad de Vamos Tomar. Gracias a todos los que nos habéis leído, jugado a los juegos y compartido con amigos, y por todas las palabras tan bonitas que nos habéis enviado. Vuestro apoyo significa más de lo que podemos decir."
+   },
+   {
+    "en": "And what a season it has been: the Estação Natal in the Várzea Grande, CENTURY 21 Omnia's Mercado de Natal Solidário, Santa Cita's Aldeia Natal and the beautiful lights all around Tomar.",
+    "pt": "E que época tem sido: a Estação Natal na Várzea Grande, o Mercado de Natal Solidário da CENTURY 21 Omnia, a Aldeia Natal de Santa Cita e as luzes lindas por toda a cidade.",
+    "es": "Y qué temporada ha sido: la Estação Natal en la Várzea Grande, el Mercado de Natal Solidário de CENTURY 21 Omnia, la Aldeia Natal de Santa Cita y las preciosas luces por todo Tomar."
+   },
+   {
+    "en": "It isn't over yet. There are still four Christmas dates to go this week, from the last advent doors to Midnight Mass and Saturday's walk of lights. Don't miss out: they're all in the next section.",
+    "pt": "E ainda não acabou. Esta semana há mais quatro datas de Natal, das últimas portas do Advento à Missa do Galo e à caminhada das luzes de sábado. Não percam: está tudo na secção seguinte.",
+    "es": "Y aún no ha terminado. Esta semana quedan cuatro citas de Navidad, de las últimas puertas del Adviento a la Misa del Gallo y el paseo de luces del sábado. No os las perdáis: están en la sección siguiente."
+   },
+   {
+    "en": "The Christmas game keeps going: the last door opens on Christmas Eve, and every game stays open to play until the end of the year. From all of us at Vamos Tomar: a very happy Christmas.",
+    "pt": "O jogo de Natal continua: a última porta abre na véspera de Natal, e todos os jogos ficam abertos para jogar até ao fim do ano. De todos nós no Vamos Tomar: um Feliz Natal.",
+    "es": "El juego de Navidad continúa: la última puerta se abre en Nochebuena, y todos los juegos siguen abiertos hasta final de año. De parte de todos en Vamos Tomar: Feliz Navidad."
+   }
+  ],
+  "photo": "https://vamostomar.pt/data/images/feliz-natal-tomar-cover-20261220.webp",
+  "photoAlt": {
+   "en": "Four photos of Christmas in Tomar: the lit tree in the Praça da República by São João Baptista, the ice rink at the Estação Natal, Santa Cita's band of Santas under the lights, and Santa with elves and a stilt walker at the CENTURY 21 Omnia market",
+   "pt": "Quatro fotografias do Natal em Tomar: a árvore iluminada na Praça da República junto a São João Baptista, a pista de gelo da Estação Natal, a banda de Pais Natal em Santa Cita sob as luzes, e o Pai Natal com duendes e um artista de andas no mercado da CENTURY 21 Omnia",
+   "es": "Cuatro fotos de la Navidad en Tomar: el árbol iluminado en la Praça da República junto a São João Baptista, la pista de hielo de la Estação Natal, la banda de Papás Noel en Santa Cita bajo las luces, y Papá Noel con duendes y un zancudo en el mercado de CENTURY 21 Omnia"
+  },
+  "facts": [
+   {
+    "k": {
+     "en": "Christmas Day",
+     "pt": "Dia de Natal",
+     "es": "Navidad"
+    },
+    "v": {
+     "en": "Fri 25 Dec",
+     "pt": "Sex 25 dez",
+     "es": "Vie 25 dic"
+    }
+   },
+   {
+    "k": {
+     "en": "Last advent door",
+     "pt": "Última porta",
+     "es": "Última puerta"
+    },
+    "v": {
+     "en": "Thu 24 Dec",
+     "pt": "Qui 24 dez",
+     "es": "Jue 24 dic"
+    }
+   },
+   {
+    "k": {
+     "en": "Games open",
+     "pt": "Jogos abertos",
+     "es": "Juegos abiertos"
+    },
+    "v": {
+     "en": "Until 31 Dec",
+     "pt": "Até 31 dez",
+     "es": "Hasta 31 dic"
+    }
+   },
+   {
+    "k": {
+     "en": "Christmas guide",
+     "pt": "Guia de Natal",
+     "es": "Guía de Navidad"
+    },
+    "v": {
+     "en": "1 Dec – 10 Jan",
+     "pt": "1 dez – 10 jan",
+     "es": "1 dic – 10 ene"
+    }
+   }
+  ],
+  "tags": [
+   {
+    "en": "Christmas",
+    "pt": "Natal",
+    "es": "Navidad"
+   },
+   {
+    "en": "Family",
+    "pt": "Família",
+    "es": "Familia"
+   },
+   {
+    "en": "Free",
+    "pt": "Grátis",
+    "es": "Gratis"
+   }
+  ],
+  "urls": {
+   "en": "https://vamostomar.pt/en/christmas-in-tomar/",
+   "pt": "https://vamostomar.pt/pt/natal-em-tomar/",
+   "es": "https://vamostomar.pt/es/navidad-en-tomar/"
+  },
+  "url": "https://vamostomar.pt/pt/natal-em-tomar/",
+  "links": {},
+  "cta": {
+   "en": "Open the Christmas guide",
+   "pt": "Abrir o guia de Natal",
+   "es": "Abrir la guía de Navidad"
+  },
+  "sources": []
+ },
+ "feature": {
+  "title": {
+   "en": "Lopes-Graça turns 120",
+   "pt": "Lopes-Graça faz 120 anos",
+   "es": "Lopes-Graça cumple 120 años"
+  },
+  "text": {
+   "en": "Fernando Lopes-Graça was born on 17 December 1906 at Rua Dr. Joaquim Jacinto, 25, in the old Jewish quarter, and his birthplace has been the Casa-Memória since 2008. This Sunday is the last day of the exhibition on his ties to Tomar, and at 16:00 choirs and a band play his music at the Canto Firme.",
+   "pt": "Fernando Lopes-Graça nasceu a 17 de dezembro de 1906 na Rua Dr. Joaquim Jacinto, 25, na antiga Judiaria, e a casa onde nasceu é Casa-Memória desde 2008. Este domingo é o último dia da exposição sobre a sua ligação a Tomar, e às 16h coros e uma banda tocam a sua música no Canto Firme.",
+   "es": "Fernando Lopes-Graça nació el 17 de diciembre de 1906 en la Rua Dr. Joaquim Jacinto, 25, en la antigua judería, y su casa natal es Casa-Memória desde 2008. Este domingo es el último día de la exposición sobre su vínculo con Tomar, y a las 16:00 coros y una banda tocan su música en el Canto Firme."
+  },
+  "cta": {
+   "en": "Visit the Casa-Memória",
+   "pt": "Visitar a Casa-Memória",
+   "es": "Visitar la Casa-Memória"
+  },
+  "url": "https://vamostomar.pt/#/see/casa-memoria-lopes-graca",
+  "badge": {
+   "big": "120",
+   "small": {
+    "en": "Years · 1906–2026",
+    "pt": "Anos · 1906–2026",
+    "es": "Años · 1906–2026"
+   },
+   "date": {
+    "en": "Born 17 December",
+    "pt": "Nasceu a 17 de dezembro",
+    "es": "Nació el 17 de diciembre"
+   }
+  }
+ },
+ "christmas": {
+  "intro": {
+   "en": "The last five advent doors open, the Estação Natal opens on Christmas Day evening, and Além da Ribeira lights up on Saturday.",
+   "pt": "Abrem as últimas cinco portas do Advento, a Estação Natal abre ao fim da tarde do dia de Natal e Além da Ribeira ilumina-se no sábado.",
+   "es": "Se abren las últimas cinco puertas del Adviento, la Estação Natal abre la tarde del día de Navidad y Além da Ribeira se ilumina el sábado."
+  },
+  "image": {
+   "src": "https://vamostomar.pt/data/images/advent-games-20261206.webp",
+   "alt": {
+    "en": "Screenshots of the advent calendar's first five games: spot the difference, present memory, flying sleigh, the Manueline doorway puzzle and stacking the Tabuleiro",
+    "pt": "Capturas dos cinco primeiros jogos do Calendário do Advento: descobre as diferenças, memória de presentes, trenó voador, o portal manuelino e monta o Tabuleiro",
+    "es": "Capturas de los cinco primeros juegos del Calendario de Adviento: encuentra las diferencias, memoria de regalos, trineo volador, el portal manuelino y monta el Tabuleiro"
+   },
+   "caption": {
+    "en": "Some of the games so far. The last door opens on Christmas Eve, and every game stays open until the end of the year.",
+    "pt": "Alguns dos jogos até agora. A última porta abre na véspera de Natal, e todos os jogos ficam abertos até ao fim do ano.",
+    "es": "Algunos de los juegos hasta ahora. La última puerta se abre en Nochebuena, y todos siguen abiertos hasta final de año."
+   }
+  },
+  "items": [
+   {
+    "when": {
+     "en": "Sun 20 – Thu 24 Dec",
+     "pt": "Dom 20 – Qui 24 dez",
+     "es": "Dom 20 – Jue 24 dic"
+    },
+    "title": {
+     "en": "Advent calendar: doors 20–24",
+     "pt": "Calendário do Advento: portas 20 a 24",
+     "es": "Calendario de Adviento: puertas 20 a 24"
+    },
+    "text": {
+     "en": "A free mini-game every day; door 24 is a surprise for Christmas Eve, and all games stay open until 31 Dec.",
+     "pt": "Um minijogo gratuito por dia; a porta 24 é uma surpresa para a consoada, e os jogos ficam até 31 dez.",
+     "es": "Un minijuego gratis cada día; la puerta 24 es una sorpresa para Nochebuena, y los juegos siguen hasta el 31 dic."
+    },
+    "place": {
+     "en": "Online",
+     "pt": "Online",
+     "es": "Online"
+    },
+    "free": true,
+    "url": "https://instagram.com/vamostomarinsta"
+   },
+   {
+    "when": {
+     "en": "Sun 20, Wed 23, Fri 25, Sat 26",
+     "pt": "Dom 20, qua 23, sex 25, sáb 26",
+     "es": "Dom 20, mié 23, vie 25, sáb 26"
+    },
+    "title": {
+     "en": "Estação Natal: this week's hours",
+     "pt": "Estação Natal: horário da semana",
+     "es": "Estação Natal: horario de la semana"
+    },
+    "text": {
+     "en": "Sun (tbc) and Wed 11:00–20:00, Christmas Day 16:00–23:00, Sat 11:00–23:00. Closed Mon, Tue and Christmas Eve.",
+     "pt": "Dom (a confirmar) e qua 11h–20h, dia de Natal 16h–23h, sáb 11h–23h. Fechada seg, ter e na véspera de Natal.",
+     "es": "Dom (por confirmar) y mié 11:00–20:00, Navidad 16:00–23:00, sáb 11:00–23:00. Cerrada lun, mar y en Nochebuena."
+    },
+    "place": {
+     "en": "Várzea Grande",
+     "pt": "Várzea Grande",
+     "es": "Várzea Grande"
+    },
+    "url": "https://vamostomar.pt/pt/natal-em-tomar/#estacao"
+   },
+   {
+    "when": {
+     "en": "Thu 24 Dec · times vary",
+     "pt": "Qui 24 dez · horários variam",
+     "es": "Jue 24 dic · horarios variables"
+    },
+    "title": {
+     "en": "Missa do Galo",
+     "pt": "Missa do Galo",
+     "es": "Misa del Gallo"
+    },
+    "text": {
+     "en": "Christmas Eve Mass in the parish churches of the town and the villages.",
+     "pt": "A missa da noite de Natal nas igrejas paroquiais da cidade e das aldeias.",
+     "es": "La misa de Nochebuena en las iglesias parroquiales de la ciudad y los pueblos."
+    },
+    "place": {
+     "en": "Parish churches",
+     "pt": "Igrejas paroquiais",
+     "es": "Iglesias parroquiales"
+    },
+    "url": "https://vamostomar.pt/pt/natal-em-tomar/"
+   },
+   {
+    "when": {
+     "en": "Sat 26 Dec · 20:00",
+     "pt": "Sáb 26 dez · 20:00",
+     "es": "Sáb 26 dic · 20:00"
+    },
+    "title": {
+     "en": "Caminhada das Luzes",
+     "pt": "Caminhada das Luzes",
+     "es": "Caminhada das Luzes"
+    },
+    "text": {
+     "en": "Deck yourself, your bike or your car in LED lights for a night walk; meet 19:30, dance from 22:00.",
+     "pt": "Enfeitem-se a si, à bicicleta ou ao carro com luzes LED para uma caminhada noturna; encontro 19h30, baile às 22h.",
+     "es": "Decórate a ti, tu bici o tu coche con luces LED para un paseo nocturno; encuentro 19:30, baile desde las 22:00."
+    },
+    "place": {
+     "en": "Centro de Convívios da Portela da Vila, Além da Ribeira",
+     "pt": "Centro de Convívios da Portela da Vila, Além da Ribeira",
+     "es": "Centro de Convívios da Portela da Vila, Além da Ribeira"
+    },
+    "free": true,
+    "url": "https://otemplario.pt/alem-da-ribeira-desafia-populacao-a-dar-asas-a-imaginacao-na-caminhada-das-luzes/"
+   }
+  ]
+ },
+ "events": [
+  {
+   "date": "2026-12-20",
+   "dateEnd": null,
+   "time": "16:00",
+   "featured": true,
+   "free": false,
+   "icon": "music",
+   "photo": "https://vamostomar.pt/data/images/lopes-graca-120-concert-20261220.webp",
+   "url": "https://otemplario.pt/ha-120-anos-nascia-em-tomar-fernando-lopes-graca-um-dos-maiores-compositores-portugueses/",
+   "when": {
+    "en": "Sunday 20 Dec · 16:00",
+    "pt": "Domingo 20 dez · 16:00",
+    "es": "Domingo 20 dic · 16:00"
+   },
+   "title": {
+    "en": "Lopes-Graça 120: choirs and band",
+    "pt": "Lopes-Graça 120: coros e banda",
+    "es": "Lopes-Graça 120: coros y banda"
+   },
+   "text": {
+    "en": "Coro Canto Firme, Coro Amigos da Música de Espinho and the Gualdim Pais band play his music. Ticket price not published.",
+    "pt": "O Coro Canto Firme, o Coro Amigos da Música de Espinho e a Banda Gualdim Pais tocam a sua música. Preço por divulgar.",
+    "es": "El Coro Canto Firme, el Coro Amigos da Música de Espinho y la Banda Gualdim Pais tocan su música. Precio sin publicar."
+   },
+   "place": {
+    "en": "Auditório Lopes-Graça, Canto Firme",
+    "pt": "Auditório Lopes-Graça, Canto Firme",
+    "es": "Auditório Lopes-Graça, Canto Firme"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "dateEnd": null,
+   "time": "11:00",
+   "featured": false,
+   "free": false,
+   "icon": "film",
+   "photo": "https://vamostomar.pt/data/images/asterix-reino-nubia-20261220.webp",
+   "url": "https://cineteatro.cm-tomar.pt/",
+   "when": {
+    "en": "Sunday 20 Dec · 11:00",
+    "pt": "Domingo 20 dez · 11:00",
+    "es": "Domingo 20 dic · 11:00"
+   },
+   "title": {
+    "en": "Family film: Astérix e o Reino da Núbia",
+    "pt": "Filme em família: Astérix e o Reino da Núbia",
+    "es": "Cine en familia: Astérix e o Reino da Núbia"
+   },
+   "text": {
+    "en": "A Sunday-morning family screening at the Cine-Teatro Paraíso. Shown again on Sun 27 Dec at 11:00.",
+    "pt": "Uma sessão de domingo de manhã para toda a família no Cine-Teatro Paraíso. Repete no domingo, 27 dez, às 11h.",
+    "es": "Una sesión de domingo por la mañana para toda la familia en el Cine-Teatro Paraíso. Se repite el dom 27 dic a las 11:00."
+   },
+   "place": {
+    "en": "Cine-Teatro Paraíso",
+    "pt": "Cine-Teatro Paraíso",
+    "es": "Cine-Teatro Paraíso"
+   }
+  },
+  {
+   "date": "2026-12-20",
+   "dateEnd": "2026-12-27",
+   "time": null,
+   "featured": false,
+   "free": false,
+   "icon": "star",
+   "photo": "https://vamostomar.pt/data/images/exhibitions-last-week-20261220.webp",
+   "url": "https://www.cm-tomar.pt/comunicacao/agenda",
+   "when": {
+    "en": "Until Sun 27 Dec",
+    "pt": "Até dom 27 dez",
+    "es": "Hasta dom 27 dic"
+   },
+   "title": {
+    "en": "Last week for four exhibitions",
+    "pt": "Última semana de quatro exposições",
+    "es": "Última semana de cuatro exposiciones"
+   },
+   "text": {
+    "en": "Catarina Tavares' paintings, UPT students' Mostra Criativa, five centuries of printing and the Sítios art show.",
+    "pt": "Pintura de Catarina Tavares, a Mostra Criativa da UPT, cinco séculos de tipografia e a mostra Sítios da Palavra.",
+    "es": "Pintura de Catarina Tavares, la Mostra Criativa de la UPT, cinco siglos de imprenta y la muestra Sítios da Palavra."
+   },
+   "place": {
+    "en": "Casa Manuel Guimarães · Casa dos Cubos · Casa Vieira Guimarães · Levada",
+    "pt": "Casa Manuel Guimarães · Casa dos Cubos · Casa Vieira Guimarães · Levada",
+    "es": "Casa Manuel Guimarães · Casa dos Cubos · Casa Vieira Guimarães · Levada"
+   }
+  }
+ ],
+ "news": [
+  {
+   "cat": "environment",
+   "src": "O Templário",
+   "url": "https://otemplario.pt/tejo-ambiente-anuncia-alteracoes-nos-servicos-durante-a-epoca-natalicia/",
+   "head": {
+    "en": "Holidays: Tejo Ambiente shops shut, no rubbish round on the 25th",
+    "pt": "Festas: lojas da Tejo Ambiente fecham e não há recolha a 25",
+    "es": "Fiestas: las tiendas de Tejo Ambiente cierran y no hay recogida el 25"
+   },
+   "body": {
+    "en": "Tejo Ambiente's customer service shops, including Tomar's, close on 24 and 31 December. Collection of ordinary (unsorted) household waste is suspended on 25 December and 1 January. The only change to bio-waste rounds is in Ourém, so nothing else changes in Tomar.",
+    "pt": "As lojas de atendimento da Tejo Ambiente, incluindo a de Tomar, fecham a 24 e 31 de dezembro. A recolha de resíduos indiferenciados está suspensa a 25 de dezembro e a 1 de janeiro. A única mudança na recolha de biorresíduos é em Ourém, por isso em Tomar não muda mais nada.",
+    "es": "Las tiendas de atención de Tejo Ambiente, incluida la de Tomar, cierran el 24 y el 31 de diciembre. La recogida de residuos no separados se suspende el 25 de diciembre y el 1 de enero. El único cambio en la recogida de biorresiduos es en Ourém, así que en Tomar no cambia nada más."
+   }
+  },
+  {
+   "cat": "environment",
+   "src": "Rádio Hertz",
+   "url": "https://radiohertz.pt/tomar-perdas-sucessivas-de-agua-continuam-como-grande-dor-de-cabeca-ate-agora-neste-ano-concelho-ja-regista-cerca-de-300-avarias-na-rede-de-abastecimento/",
+   "head": {
+    "en": "308 pipe faults this year, and Mendacha loses 94% of its water",
+    "pt": "308 avarias na rede este ano, e a Mendacha perde 94% da água",
+    "es": "308 averías en la red este año, y Mendacha pierde el 94% del agua"
+   },
+   "body": {
+    "en": "Tejo Ambiente logged 308 faults on Tomar's water network up to mid-December, with about 130 in the city-centre parish. Mayor Tiago Carrão calls the Mendacha subsystem critical: its 253 km of limescaled pipes serve over 5,000 homes, and only 6 litres in every 100 are billed. The Assembleia Municipal votes on the 2027 water tariffs on Monday.",
+    "pt": "A Tejo Ambiente registou 308 avarias na rede de água de Tomar até meados de dezembro, cerca de 130 na freguesia urbana. O presidente Tiago Carrão diz que o subsistema da Mendacha está em estado crítico: 253 km de condutas com calcário servem mais de 5000 casas, e só 6 em cada 100 litros são faturados. A Assembleia Municipal vota as tarifas de 2027 na segunda-feira.",
+    "es": "Tejo Ambiente registró 308 averías en la red de agua de Tomar hasta mediados de diciembre, unas 130 en la parroquia urbana. El alcalde Tiago Carrão dice que el subsistema de Mendacha está en estado crítico: 253 km de tuberías con cal abastecen a más de 5000 casas, y solo 6 de cada 100 litros se facturan. La Assembleia Municipal vota las tarifas de 2027 el lunes."
+   }
+  },
+  {
+   "cat": "community",
+   "src": "mediotejo.net",
+   "url": "https://mediotejo.net/misericordia-de-tomar-encerra-cuidados-continuados-e-abandona-projeto-de-90-camas-na-atalaia/",
+   "head": {
+    "en": "Misericórdia closes its continuing care unit after 18 years",
+    "pt": "Misericórdia fecha a unidade de cuidados continuados ao fim de 18 anos",
+    "es": "La Misericórdia cierra su unidad de cuidados continuados tras 18 años"
+   },
+   "body": {
+    "en": "The Santa Casa da Misericórdia de Tomar has closed its 23-bed continuing care unit in the old hospital, open since 2008, and dropped a planned 90-bed unit in Atalaia. Provedor António Alexandre blames State funding that left losses of about €150,000 a year; the last patient has left and none of the 22 staff were dismissed. A 40-bed care home in the old hospital is one option under study.",
+    "pt": "A Santa Casa da Misericórdia de Tomar fechou a unidade de cuidados continuados de 23 camas no antigo hospital, aberta desde 2008, e desistiu de uma unidade de 90 camas na Atalaia. O provedor António Alexandre aponta o financiamento do Estado, que deixava prejuízos de cerca de 150 mil euros por ano; o último utente já saiu e nenhum dos 22 trabalhadores foi despedido. Um lar de 40 camas no antigo hospital é uma das hipóteses em estudo.",
+    "es": "La Santa Casa da Misericórdia de Tomar ha cerrado su unidad de cuidados continuados de 23 camas en el antiguo hospital, abierta desde 2008, y renuncia a una unidad de 90 camas en Atalaia. El provedor António Alexandre culpa a la financiación del Estado, con pérdidas de unos 150.000 euros al año; el último paciente ya salió y ninguno de los 22 trabajadores fue despedido. Una residencia de 40 plazas en el antiguo hospital es una opción en estudio."
+   }
+  },
+  {
+   "cat": "camara",
+   "src": "mediotejo.net",
+   "url": "https://mediotejo.net/tomar-decide-ate-final-do-ano-futuro-das-obras-na-gualdim-pais-que-mantem-alunos-em-contentores/",
+   "head": {
+    "en": "Gualdim Pais school works stuck at 53%; decision this month",
+    "pt": "Obras na Escola Gualdim Pais paradas nos 53%; decisão este mês",
+    "es": "Obras en la Escuela Gualdim Pais atascadas en el 53%; decisión este mes"
+   },
+   "body": {
+    "en": "The €5.5 million works at the Escola Básica Gualdim Pais, due by 31 December, are only 53% done, and about 280 pupils are in containers for a second school year. Mayor Tiago Carrão (PSD) says the Câmara will decide this month, to act in January, and ending the contract is one option; PS councillor Filipa Fernandes called the slow progress worrying.",
+    "pt": "As obras de 5,5 milhões de euros na Escola Básica Gualdim Pais, com prazo a 31 de dezembro, estão só a 53%, e cerca de 280 alunos estão em contentores pelo segundo ano letivo. O presidente Tiago Carrão (PSD) diz que a Câmara decide este mês, para avançar em janeiro, e rescindir o contrato é uma das hipóteses; a vereadora do PS Filipa Fernandes considerou preocupante o atraso.",
+    "es": "Las obras de 5,5 millones de euros en la Escola Básica Gualdim Pais, con plazo el 31 de diciembre, están solo al 53%, y unos 280 alumnos siguen en contenedores por segundo curso. El alcalde Tiago Carrão (PSD) dice que la Câmara decidirá este mes, para actuar en enero, y rescindir el contrato es una opción; la concejala del PS Filipa Fernandes calificó el retraso de preocupante."
+   }
+  },
+  {
+   "cat": "camara",
+   "src": "Rádio Hertz",
+   "url": "https://radiohertz.pt/tomar-habitacoes-a-arrendamento-acessivel-apenas-87-das-202-candidaturas-foram-aceites-pela-camara/",
+   "head": {
+    "en": "Affordable rents: 87 of 202 applications accepted for 44 homes",
+    "pt": "Renda acessível: 87 de 202 candidaturas aceites para 44 casas",
+    "es": "Alquiler asequible: 87 de 202 solicitudes aceptadas para 44 viviendas"
+   },
+   "body": {
+    "en": "The Câmara received 202 applications for 44 affordable-rent homes, 32 in Choromela and 12 in Marmelais, and the jury admitted 87. Most of the 115 excluded had applied alone, and there are no studios or one-bedroom (T0 or T1) homes; PS councillor Filipa Fernandes asked for some to be built. Applicants can now lodge complaints.",
+    "pt": "A Câmara recebeu 202 candidaturas para 44 casas de renda acessível, 32 na Choromela e 12 em Marmelais, e o júri admitiu 87. A maioria dos 115 excluídos candidatou-se sozinha, e não há tipologias T0 ou T1; a vereadora do PS Filipa Fernandes pediu que se criem. Segue-se a fase de reclamações.",
+    "es": "La Câmara recibió 202 solicitudes para 44 viviendas de alquiler asequible, 32 en Choromela y 12 en Marmelais, y el jurado admitió 87. La mayoría de los 115 excluidos se presentó sola, y no hay tipologías T0 ni T1; la concejala del PS Filipa Fernandes pidió que se creen. Ahora sigue la fase de reclamaciones."
+   }
+  },
+  {
+   "cat": "culture",
+   "src": "mediotejo.net",
+   "url": "https://mediotejo.net/tomar-procura-solucao-para-canto-firme-com-sede-em-leilao-devido-a-dificuldades-financeiras/",
+   "head": {
+    "en": "Canto Firme's headquarters goes up for auction",
+    "pt": "A sede do Canto Firme vai a leilão",
+    "es": "La sede del Canto Firme sale a subasta"
+   },
+   "body": {
+    "en": "The four-storey home of Canto Firme de Tomar, the cultural association founded in 1982, is up for auction on e-leilões, with a base value of €823,724.65 and a minimum of €700,165.95. Mayor Tiago Carrão (PSD) said its money problems go back years and the Câmara has no right of first refusal, but offered to help; PS councillor Hugo Cristóvão asked what the Câmara is doing to keep its work going.",
+    "pt": "A sede de quatro pisos do Canto Firme de Tomar, associação cultural fundada em 1982, está em leilão na plataforma e-leilões, com valor base de 823.724,65 euros e mínimo de 700.165,95 euros. O presidente Tiago Carrão (PSD) disse que as dificuldades financeiras vêm de há anos e que a Câmara não tem direito de preferência, mas ofereceu ajuda; o vereador do PS Hugo Cristóvão perguntou o que a Câmara está a fazer para manter a atividade.",
+    "es": "La sede de cuatro plantas del Canto Firme de Tomar, asociación cultural fundada en 1982, está en subasta en la plataforma e-leilões, con valor base de 823.724,65 euros y mínimo de 700.165,95 euros. El alcalde Tiago Carrão (PSD) dijo que sus problemas financieros vienen de años y que la Câmara no tiene derecho de tanteo, pero ofreció ayuda; el concejal del PS Hugo Cristóvão preguntó qué hace la Câmara para mantener su actividad."
+   }
+  },
+  {
+   "cat": "sport",
+   "src": "Rádio Hertz",
+   "url": "https://radiohertz.pt/natacao-tomarense-rafaela-mendes-brilha-em-casa-nos-nacionais-e-faz-historia-nos-100-costas/",
+   "head": {
+    "en": "Rafaela Mendes breaks the minute in the 100 m backstroke at home",
+    "pt": "Rafaela Mendes nada os 100 costas abaixo do minuto, em casa",
+    "es": "Rafaela Mendes baja del minuto en los 100 espalda, en casa"
+   },
+   "body": {
+    "en": "At the national junior and senior championships in Tomar's municipal pools (10–13 December), Tomar swimmer Rafaela Mendes won 10 medals in her first senior year. Her 59.73 in the 100 m backstroke made her only the third Portuguese woman under a minute, and her 2:09.07 in the 200 m is the second-best Portuguese time ever.",
+    "pt": "Nos Nacionais de juniores e seniores, nas piscinas municipais de Tomar (10 a 13 de dezembro), a tomarense Rafaela Mendes conquistou 10 medalhas no primeiro ano como sénior. Os 59,73 nos 100 costas fazem dela apenas a terceira portuguesa abaixo do minuto, e os 2:09,07 nos 200 são o segundo melhor tempo português de sempre.",
+    "es": "En los Nacionales júnior y absolutos, en las piscinas municipales de Tomar (10 al 13 de diciembre), la tomarense Rafaela Mendes ganó 10 medallas en su primer año absoluto. Sus 59,73 en los 100 espalda la convierten en solo la tercera portuguesa por debajo del minuto, y sus 2:09,07 en los 200 son la segunda mejor marca portuguesa de la historia."
+   }
+  }
+ ],
+ "fact": {
+  "id": "levada-1912",
+  "en": "At the Levada on the Nabão, the mill machinery installed in 1912 is still in place, a reminder of when the river powered Tomar's industry.",
+  "pt": "Na Levada, junto ao Nabão, o maquinismo da moagem instalado em 1912 ainda está no lugar, lembrança do tempo em que o rio movia a indústria de Tomar.",
+  "es": "En la Levada, junto al Nabão, la maquinaria del molino instalada en 1912 sigue en su sitio, recuerdo de cuando el río movía la industria de Tomar."
+ },
+ "coming": [
+  {
+   "when": {
+    "en": "Sun 27 Dec",
+    "pt": "Dom 27 dez",
+    "es": "Dom 27 dic"
+   },
+   "text": {
+    "en": "Last day for four exhibitions; the Estação Natal opens 11:00–23:00.",
+    "pt": "Último dia de quatro exposições; a Estação Natal abre das 11h às 23h.",
+    "es": "Último día de cuatro exposiciones; la Estação Natal abre de 11:00 a 23:00."
+   }
+  },
+  {
+   "when": {
+    "en": "Mon 28 Dec",
+    "pt": "Seg 28 dez",
+    "es": "Lun 28 dic"
+   },
+   "text": {
+    "en": "«Conversa-Açorda» at the Cine-Teatro Paraíso, 21:00.",
+    "pt": "«Conversa-Açorda» no Cine-Teatro Paraíso, às 21h.",
+    "es": "«Conversa-Açorda» en el Cine-Teatro Paraíso, a las 21:00."
+   }
+  },
+  {
+   "when": {
+    "en": "Wed 30 Dec",
+    "pt": "Qua 30 dez",
+    "es": "Mié 30 dic"
+   },
+   "text": {
+    "en": "Last day of the Estação Natal in the Várzea Grande.",
+    "pt": "Último dia da Estação Natal na Várzea Grande.",
+    "es": "Último día de la Estação Natal en la Várzea Grande."
+   }
+  },
+  {
+   "when": {
+    "en": "Thu 31 Dec",
+    "pt": "Qui 31 dez",
+    "es": "Jue 31 dic"
+   },
+   "text": {
+    "en": "New Year's Eve in the Praça da República from 23:00, free (to be confirmed).",
+    "pt": "Passagem de ano na Praça da República a partir das 23h, entrada livre (por confirmar).",
+    "es": "Nochevieja en la Praça da República desde las 23:00, entrada libre (por confirmar)."
+   }
+  },
+  {
+   "when": {
+    "en": "Fri 1 Jan",
+    "pt": "Sex 1 jan",
+    "es": "Vie 1 ene"
+   },
+   "text": {
+    "en": "New Year's Day holiday: no unsorted waste collection.",
+    "pt": "Feriado de Ano Novo: sem recolha de resíduos indiferenciados.",
+    "es": "Festivo de Año Nuevo: sin recogida de residuos no separados."
+   }
+  }
+ ],
+ "whatsapp": {
+  "en": "This Week in Tomar (20–26 Dec): Merry Christmas from Vamos Tomar! Our first Christmas, Lopes-Graça at 120 with a concert on Sunday at 16:00, and the last advent door on Christmas Eve. https://vamostomar.pt/weekly/?lang=en",
+  "pt": "Esta Semana em Tomar (20–26 dez): Feliz Natal do Vamos Tomar! O nosso primeiro Natal, Lopes-Graça aos 120 anos com concerto no domingo às 16h, e a última porta do Advento na consoada. https://vamostomar.pt/weekly/",
+  "es": "Esta Semana en Tomar (20–26 dic): ¡Feliz Navidad de Vamos Tomar! Nuestra primera Navidad, Lopes-Graça a los 120 con concierto el domingo a las 16:00, y la última puerta del Adviento en Nochebuena. https://vamostomar.pt/weekly/?lang=es"
+ },
+ "instagram": {
+  "spotlight": {
+   "caption": "Feliz Natal, Tomar! 🎄 Este é o primeiro Natal do Vamos Tomar, e queremos agradecer a todos vocês pelo apoio e pelas palavras simpáticas.\n\nQue época tem sido: a @estacaonataltomar na Várzea Grande, o Mercado de Natal Solidário da @c21omnia, a Aldeia Natal de Santa Cita e as luzes lindas do @municipiodetomar por toda a cidade.\n\nE ainda não acabou: esta semana há mais quatro datas de Natal. Não percam! O jogo de Natal continua: a última porta abre a 24, e os jogos ficam abertos até ao fim do ano.\n\nEstá tudo na edição de Natal de «Esta Semana em Tomar», já no ar — link na bio.\n\n#vamostomar #natalemtomar #tomar #feliznatal",
+   "en": "Merry Christmas, Tomar! 🎄 This is Vamos Tomar's first Christmas, and we want to thank every one of you for your support and your kind words.\n\nWhat a season it has been: @estacaonataltomar in the Várzea Grande, @c21omnia's Charity Christmas Market, Santa Cita's Aldeia Natal and @municipiodetomar's beautiful lights all around town.\n\nAnd it isn't over: there are four more Christmas dates this week. Don't miss out! The Christmas game keeps going: the last door opens on the 24th, and the games stay open until the end of the year.\n\nIt's all in the Christmas edition of \"This Week in Tomar\", out now — link in bio.",
+   "alt": {
+    "pt": "Obrigado, Tomar, pelo nosso primeiro Natal! 🎄 Estes foram alguns dos momentos mais bonitos da época.",
+    "en": "Thank you, Tomar, for our first Christmas! 🎄 These were some of the season's best moments."
+   },
+   "check": [
+    "Santa Cita is named in plain text: add its @ if you know it.",
+    "Post your four photos as the carousel. The caption says the edition is already out, as it now goes up on Sunday."
+   ]
+  },
+  "edition": {
+   "caption": "🗞️ Feliz Natal! «Esta Semana em Tomar» n.º 13 já está no ar: de 20 a 26 de dezembro.\n\nNesta edição:\n🎄 O primeiro Natal do Vamos Tomar: obrigado a todos, da @estacaonataltomar a Santa Cita\n🎹 Lopes-Graça faz 120 anos: concerto hoje às 16h, no Canto Firme\n🎮 A última porta do Advento abre a 24; os jogos ficam até ao fim do ano\n🏥 A Misericórdia fecha a unidade de cuidados continuados\n\nE ainda o tempo, os eventos e uma curiosidade da semana. Leiam em vamostomar.pt (link na bio).\n\n#vamostomar #natalemtomar #tomar #feliznatal",
+   "en": "🗞️ Merry Christmas! \"This Week in Tomar\" no. 13 is live: 20 to 26 December.\n\nIn this edition:\n🎄 Vamos Tomar's first Christmas: thank you to everyone, from @estacaonataltomar to Santa Cita\n🎹 Lopes-Graça turns 120: concert today at 16:00, at the Canto Firme\n🎮 The last advent door opens on the 24th; the games stay open until the end of the year\n🏥 The Misericórdia closes its continuing care unit\n\nPlus the weather, the events and a fact of the week. Read it at vamostomar.pt (link in bio).",
+   "check": [
+    "Canto Firme left untagged: add its @ if you know it."
+   ]
+  }
+ },
+ "sourcesChecked": [
+  {
+   "src": "Rádio Hertz (local)",
+   "ok": true,
+   "items": 20
+  },
+  {
+   "src": "Rádio Hertz (desporto)",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "src": "O Templário",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "src": "Cidade de Tomar",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "src": "mediotejo.net",
+   "ok": true,
+   "items": 10
+  },
+  {
+   "src": "MET Norway",
+   "ok": true,
+   "items": 7
+  },
+  {
+   "src": "IPMA warnings (STM)",
+   "ok": true,
+   "items": 0
+  },
+  {
+   "src": "Cine-Teatro Paraíso",
+   "ok": true,
+   "items": 6
+  },
+  {
+   "src": "Vamos Tomar Christmas guide",
+   "ok": true,
+   "items": 2
+  }
+ ]
+}
