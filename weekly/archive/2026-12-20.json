@@ -2,7 +2,7 @@
  "schema": 2,
  "date": "2026-12-20",
  "edition": 13,
- "publishAt": "2026-12-20T08:00:00+00:00",
+ "publishAt": "2026-12-20T09:56:46.396Z",
  "generatedAt": "2026-12-20T09:40:37Z",
  "theme": "christmas",
  "range": {
@@ -737,5 +737,6 @@
    "ok": true,
    "items": 2
   }
- ]
+ ],
+ "confirmedAt": "2026-12-20T09:56:46.396Z"
 }
