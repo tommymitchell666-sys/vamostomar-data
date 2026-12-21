@@ -111,6 +111,8 @@ button.btn{font-family:var(--body);font-size:15px;font-weight:700}
 .cv-also small{font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--gold-text)}
 .cv-also b{font-family:var(--display);font-size:18px;line-height:1.2;font-weight:700}
 .cv-ig{margin-top:18px;align-self:flex-start;min-height:40px;font-size:14px}
+.cv-follow{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.cv-follow .cv-ig{margin-top:0}
 
 .story-tile{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:40px;padding:36px 44px 38px;scroll-margin-top:16px}
 .st-kicker{font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red)}
@@ -344,6 +346,7 @@ var T={
   edition:{en:"Edition No.",pt:"Edição n.º",es:"Edición n.º"},
   tagline:{en:"Every Sunday at 08:00 · What's on, what happened and what's next",pt:"Todos os domingos às 08:00 · O que há para fazer, o que aconteceu e o que aí vem",es:"Cada domingo a las 08:00 · Qué hacer, qué pasó y qué viene"},
   follow:{en:"Follow @vamostomarinsta",pt:"Segue @vamostomarinsta",es:"Sigue @vamostomarinsta"},
+  followFb:{en:"Follow us on Facebook",pt:"Segue-nos no Facebook",es:"Síguenos en Facebook"},
   weather:{en:"The Week's Weather",pt:"O Tempo da Semana",es:"El Tiempo de la Semana"},
   wsrc:{en:"Forecast: MET Norway (yr.no)",pt:"Previsão: MET Norway (yr.no)",es:"Previsión: MET Norway (yr.no)"},
   spotlight:{en:"This Week's Spotlight",pt:"Destaque da Semana",es:"Destacado de la Semana"},
@@ -659,7 +662,7 @@ function render(){
     if(lines.length) side.appendChild(el("div",{class:"cv-also"},[el("h3",{text:tr(sp?T.alsoIn:T.inside)}),el("ul",null,lines.map(function(x){
       return el("li",null,[el("a",{href:x.href},[el("small",{text:x.lab}),el("b",{text:x.text})])]);
     }))]));
-    side.appendChild(el("a",{class:"btn ig cv-ig",href:"https://instagram.com/vamostomarinsta",rel:"noopener"},[svg('<rect x="3" y="3" width="18" height="18" rx="5" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/>',18,18,"0 0 24 24"),tr(T.follow)]));
+    side.appendChild(el("div",{class:"cv-follow"},[el("a",{class:"btn ig cv-ig",href:"https://instagram.com/vamostomarinsta",rel:"noopener"},[svg('<rect x="3" y="3" width="18" height="18" rx="5" stroke="#fff" stroke-width="2"/><circle cx="12" cy="12" r="4" stroke="#fff" stroke-width="2"/><circle cx="17.5" cy="6.5" r="1" fill="#fff"/>',18,18,"0 0 24 24"),tr(T.follow)]),el("a",{class:"btn fb cv-ig",href:"https://www.facebook.com/profile.php?id=61594544646601",target:"_blank",rel:"noopener"},[svg('<path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" stroke="#fff" stroke-width="2" stroke-linejoin="round"/>',18,18,"0 0 24 24"),tr(T.followFb)])]));
     var grid=el("div",{class:"cv-grid"},photo?[photo,side]:[side]);
     if(!photo) grid.style.gridTemplateColumns="1fr";
     coverKids.push(grid);
